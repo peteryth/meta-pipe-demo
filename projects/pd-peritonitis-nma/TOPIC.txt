@@ -1,0 +1,10 @@
+Empirical intraperitoneal antibiotic regimens for peritoneal dialysis-associated peritonitis: a network meta-analysis.
+
+Question: in patients on peritoneal dialysis with bacterial peritonitis, which empirical intraperitoneal (IP)
+antibiotic regimen (e.g. vancomycin or cefazolin for Gram-positive cover combined with ceftazidime, cefepime,
+an aminoglycoside or a carbapenem for Gram-negative cover; or monotherapy) gives the highest primary cure and the
+lowest treatment failure, relapse and catheter removal?
+
+Prior evidence: Cochrane review "Treatment for peritoneal dialysis-associated peritonitis" (2014, PMID 24771351;
+pairwise only) and a proportional meta-analysis (BMC Infect Dis 2014, PMID 25135487). No network meta-analysis found
+(competitor scan 2026-12-19).

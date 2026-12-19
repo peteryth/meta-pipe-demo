@@ -1,0 +1,27 @@
+scan:
+  registry_years: 3
+  review_years: 3
+  positive_control: CRD420251083802
+
+candidates:
+  - id: pd-peritonitis-empiric-ip-nma
+    title: "Empirical intraperitoneal antibiotic regimens for peritoneal dialysis-associated peritonitis: a network meta-analysis"
+    review_question: "Which empirical intraperitoneal antibiotic regimen gives the highest primary cure and lowest treatment failure / catheter removal in PD-associated peritonitis?"
+    analysis: nma
+    pico:
+      condition: ["peritoneal dialysis-associated peritonitis", "peritoneal dialysis associated peritonitis",
+                  "peritoneal dialysis peritonitis", "PD-associated peritonitis", "PD peritonitis",
+                  "PD-related peritonitis", "peritoneal dialysis-related peritonitis", "CAPD peritonitis",
+                  "peritonitis in peritoneal dialysis"]
+      population: ["adults and children on peritoneal dialysis with bacterial peritonitis"]
+      intervention: ["antibiotic", "antibiotics", "antibiotic regimens", "antimicrobial", "intraperitoneal",
+                     "vancomycin", "cefazolin", "ceftazidime", "cephalosporin", "cephalosporins",
+                     "aminoglycoside", "aminoglycosides", "gentamicin", "amikacin", "netilmicin",
+                     "cefepime", "carbapenem", "imipenem", "meropenem", "teicoplanin", "quinolone", "ciprofloxacin"]
+      comparator: ["other antibiotic regimen"]
+      outcomes: ["primary cure", "treatment failure", "relapse", "catheter removal", "technique failure", "mortality"]
+      exclude_terms: ["prophylaxis", "prevention", "exit-site", "exit site", "fungal peritonitis",
+                      "spontaneous bacterial peritonitis", "cirrhosis"]
+    assessments: {connected_rct_network: null, transitivity: null, substantive_novelty: null}
+    adjudications:
+      CRD42024529667: {verdict: different, note: "vancomycin serum level (TDM) vs outcomes, not a comparison of empirical regimens"}

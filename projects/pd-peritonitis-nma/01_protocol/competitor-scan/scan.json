@@ -1,0 +1,3509 @@
+{
+  "meta": {
+    "scanned_at": "2026-12-19T06:57:01+00:00",
+    "positive_control": {
+      "ok": true,
+      "accession": "CRD420251083802",
+      "title": "Comparative Efficacy and Safety of Immunotherapeutic Strategies for Cervical Cancer: A Network Meta-Analysis of Randomized Controlled Trials"
+    },
+    "inplasy_control": {
+      "ok": true,
+      "accession": "INPLASY202030017",
+      "error": null
+    },
+    "osf_control": {
+      "ok": true,
+      "accession": "OSF:apwef",
+      "error": null
+    },
+    "registry_since_year": 2024,
+    "review_since": "2023-12-19",
+    "candidates_file": "../../projects/pd-peritonitis-nma/01_protocol/competitor-scan-candidates.yaml",
+    "similar": false
+  },
+  "results": [
+    {
+      "id": "pd-peritonitis-empiric-ip-nma",
+      "title": "Empirical intraperitoneal antibiotic regimens for peritoneal dialysis-associated peritonitis: a network meta-analysis",
+      "decision": "PENDING_REVIEW",
+      "reasons": [
+        "manual gates not yet assessed: connected_rct_network, transitivity, substantive_novelty"
+      ],
+      "checks": {
+        "prospero": [
+          {
+            "label": "condition AND intervention, all years",
+            "query": "(\"peritoneal dialysis-associated peritonitis\" OR \"peritoneal dialysis associated peritonitis\" OR \"peritoneal dialysis peritonitis\" OR \"PD-associated peritonitis\" OR \"PD peritonitis\" OR \"PD-related peritonitis\" OR \"peritoneal dialysis-related peritonitis\" OR \"CAPD peritonitis\" OR \"peritonitis in peritoneal dialysis\") AND (antibiotic OR antibiotics OR \"antibiotic regimens\" OR antimicrobial OR intraperitoneal OR vancomycin OR cefazolin OR ceftazidime OR cephalosporin OR cephalosporins OR aminoglycoside OR aminoglycosides OR gentamicin OR amikacin OR netilmicin OR cefepime OR carbapenem OR imipenem OR meropenem OR teicoplanin OR quinolone OR ciprofloxacin)",
+            "filters": [],
+            "ok": true,
+            "total_hits": 24,
+            "retrieved": 24,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "query": "(\"peritoneal dialysis-associated peritonitis\" OR \"peritoneal dialysis associated peritonitis\" OR \"peritoneal dialysis peritonitis\" OR \"PD-associated peritonitis\" OR \"PD peritonitis\" OR \"PD-related peritonitis\" OR \"peritoneal dialysis-related peritonitis\" OR \"CAPD peritonitis\" OR \"peritonitis in peritoneal dialysis\")",
+            "filters": [
+              {
+                "name": "yearfirstpublished",
+                "value": [
+                  "2024",
+                  "2025",
+                  "2026"
+                ]
+              }
+            ],
+            "ok": true,
+            "total_hits": 54,
+            "retrieved": 54,
+            "truncated": false
+          }
+        ],
+        "inplasy": [
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-associated peritonitis",
+              "antibiotic"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-associated peritonitis",
+              "antibiotics"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-associated peritonitis",
+              "antibiotic regimens"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-associated peritonitis",
+              "antimicrobial"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-associated peritonitis",
+              "intraperitoneal"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-associated peritonitis",
+              "vancomycin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-associated peritonitis",
+              "cefazolin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-associated peritonitis",
+              "ceftazidime"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-associated peritonitis",
+              "cephalosporin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-associated peritonitis",
+              "cephalosporins"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-associated peritonitis",
+              "aminoglycoside"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-associated peritonitis",
+              "aminoglycosides"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-associated peritonitis",
+              "gentamicin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-associated peritonitis",
+              "amikacin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-associated peritonitis",
+              "netilmicin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-associated peritonitis",
+              "cefepime"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-associated peritonitis",
+              "carbapenem"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-associated peritonitis",
+              "imipenem"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-associated peritonitis",
+              "meropenem"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-associated peritonitis",
+              "teicoplanin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-associated peritonitis",
+              "quinolone"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-associated peritonitis",
+              "ciprofloxacin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis associated peritonitis",
+              "antibiotic"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis associated peritonitis",
+              "antibiotics"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis associated peritonitis",
+              "antibiotic regimens"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis associated peritonitis",
+              "antimicrobial"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis associated peritonitis",
+              "intraperitoneal"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis associated peritonitis",
+              "vancomycin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis associated peritonitis",
+              "cefazolin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis associated peritonitis",
+              "ceftazidime"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis associated peritonitis",
+              "cephalosporin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis associated peritonitis",
+              "cephalosporins"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis associated peritonitis",
+              "aminoglycoside"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis associated peritonitis",
+              "aminoglycosides"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis associated peritonitis",
+              "gentamicin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis associated peritonitis",
+              "amikacin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis associated peritonitis",
+              "netilmicin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis associated peritonitis",
+              "cefepime"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis associated peritonitis",
+              "carbapenem"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis associated peritonitis",
+              "imipenem"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis associated peritonitis",
+              "meropenem"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis associated peritonitis",
+              "teicoplanin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis associated peritonitis",
+              "quinolone"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis associated peritonitis",
+              "ciprofloxacin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis peritonitis",
+              "antibiotic"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis peritonitis",
+              "antibiotics"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis peritonitis",
+              "antibiotic regimens"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis peritonitis",
+              "antimicrobial"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis peritonitis",
+              "intraperitoneal"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis peritonitis",
+              "vancomycin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis peritonitis",
+              "cefazolin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis peritonitis",
+              "ceftazidime"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis peritonitis",
+              "cephalosporin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis peritonitis",
+              "cephalosporins"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis peritonitis",
+              "aminoglycoside"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis peritonitis",
+              "aminoglycosides"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis peritonitis",
+              "gentamicin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis peritonitis",
+              "amikacin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis peritonitis",
+              "netilmicin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis peritonitis",
+              "cefepime"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis peritonitis",
+              "carbapenem"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis peritonitis",
+              "imipenem"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis peritonitis",
+              "meropenem"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis peritonitis",
+              "teicoplanin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis peritonitis",
+              "quinolone"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis peritonitis",
+              "ciprofloxacin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-associated peritonitis",
+              "antibiotic"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-associated peritonitis",
+              "antibiotics"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-associated peritonitis",
+              "antibiotic regimens"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-associated peritonitis",
+              "antimicrobial"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-associated peritonitis",
+              "intraperitoneal"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-associated peritonitis",
+              "vancomycin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-associated peritonitis",
+              "cefazolin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-associated peritonitis",
+              "ceftazidime"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-associated peritonitis",
+              "cephalosporin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-associated peritonitis",
+              "cephalosporins"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-associated peritonitis",
+              "aminoglycoside"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-associated peritonitis",
+              "aminoglycosides"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-associated peritonitis",
+              "gentamicin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-associated peritonitis",
+              "amikacin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-associated peritonitis",
+              "netilmicin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-associated peritonitis",
+              "cefepime"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-associated peritonitis",
+              "carbapenem"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-associated peritonitis",
+              "imipenem"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-associated peritonitis",
+              "meropenem"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-associated peritonitis",
+              "teicoplanin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-associated peritonitis",
+              "quinolone"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-associated peritonitis",
+              "ciprofloxacin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD peritonitis",
+              "antibiotic"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD peritonitis",
+              "antibiotics"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD peritonitis",
+              "antibiotic regimens"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD peritonitis",
+              "antimicrobial"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD peritonitis",
+              "intraperitoneal"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD peritonitis",
+              "vancomycin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD peritonitis",
+              "cefazolin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD peritonitis",
+              "ceftazidime"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD peritonitis",
+              "cephalosporin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD peritonitis",
+              "cephalosporins"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD peritonitis",
+              "aminoglycoside"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD peritonitis",
+              "aminoglycosides"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD peritonitis",
+              "gentamicin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD peritonitis",
+              "amikacin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD peritonitis",
+              "netilmicin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD peritonitis",
+              "cefepime"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD peritonitis",
+              "carbapenem"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD peritonitis",
+              "imipenem"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD peritonitis",
+              "meropenem"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD peritonitis",
+              "teicoplanin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD peritonitis",
+              "quinolone"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD peritonitis",
+              "ciprofloxacin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-related peritonitis",
+              "antibiotic"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-related peritonitis",
+              "antibiotics"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-related peritonitis",
+              "antibiotic regimens"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-related peritonitis",
+              "antimicrobial"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-related peritonitis",
+              "intraperitoneal"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-related peritonitis",
+              "vancomycin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-related peritonitis",
+              "cefazolin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-related peritonitis",
+              "ceftazidime"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-related peritonitis",
+              "cephalosporin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-related peritonitis",
+              "cephalosporins"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-related peritonitis",
+              "aminoglycoside"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-related peritonitis",
+              "aminoglycosides"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-related peritonitis",
+              "gentamicin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-related peritonitis",
+              "amikacin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-related peritonitis",
+              "netilmicin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-related peritonitis",
+              "cefepime"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-related peritonitis",
+              "carbapenem"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-related peritonitis",
+              "imipenem"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-related peritonitis",
+              "meropenem"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-related peritonitis",
+              "teicoplanin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-related peritonitis",
+              "quinolone"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "PD-related peritonitis",
+              "ciprofloxacin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-related peritonitis",
+              "antibiotic"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-related peritonitis",
+              "antibiotics"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-related peritonitis",
+              "antibiotic regimens"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-related peritonitis",
+              "antimicrobial"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-related peritonitis",
+              "intraperitoneal"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-related peritonitis",
+              "vancomycin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-related peritonitis",
+              "cefazolin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-related peritonitis",
+              "ceftazidime"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-related peritonitis",
+              "cephalosporin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-related peritonitis",
+              "cephalosporins"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-related peritonitis",
+              "aminoglycoside"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-related peritonitis",
+              "aminoglycosides"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-related peritonitis",
+              "gentamicin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-related peritonitis",
+              "amikacin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-related peritonitis",
+              "netilmicin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-related peritonitis",
+              "cefepime"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-related peritonitis",
+              "carbapenem"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-related peritonitis",
+              "imipenem"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-related peritonitis",
+              "meropenem"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-related peritonitis",
+              "teicoplanin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-related peritonitis",
+              "quinolone"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritoneal dialysis-related peritonitis",
+              "ciprofloxacin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "CAPD peritonitis",
+              "antibiotic"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "CAPD peritonitis",
+              "antibiotics"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "CAPD peritonitis",
+              "antibiotic regimens"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "CAPD peritonitis",
+              "antimicrobial"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "CAPD peritonitis",
+              "intraperitoneal"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "CAPD peritonitis",
+              "vancomycin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "CAPD peritonitis",
+              "cefazolin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "CAPD peritonitis",
+              "ceftazidime"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "CAPD peritonitis",
+              "cephalosporin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "CAPD peritonitis",
+              "cephalosporins"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "CAPD peritonitis",
+              "aminoglycoside"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "CAPD peritonitis",
+              "aminoglycosides"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "CAPD peritonitis",
+              "gentamicin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "CAPD peritonitis",
+              "amikacin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "CAPD peritonitis",
+              "netilmicin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "CAPD peritonitis",
+              "cefepime"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "CAPD peritonitis",
+              "carbapenem"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "CAPD peritonitis",
+              "imipenem"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "CAPD peritonitis",
+              "meropenem"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "CAPD peritonitis",
+              "teicoplanin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "CAPD peritonitis",
+              "quinolone"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "CAPD peritonitis",
+              "ciprofloxacin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritonitis in peritoneal dialysis",
+              "antibiotic"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritonitis in peritoneal dialysis",
+              "antibiotics"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritonitis in peritoneal dialysis",
+              "antibiotic regimens"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritonitis in peritoneal dialysis",
+              "antimicrobial"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritonitis in peritoneal dialysis",
+              "intraperitoneal"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritonitis in peritoneal dialysis",
+              "vancomycin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritonitis in peritoneal dialysis",
+              "cefazolin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritonitis in peritoneal dialysis",
+              "ceftazidime"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritonitis in peritoneal dialysis",
+              "cephalosporin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritonitis in peritoneal dialysis",
+              "cephalosporins"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritonitis in peritoneal dialysis",
+              "aminoglycoside"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritonitis in peritoneal dialysis",
+              "aminoglycosides"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritonitis in peritoneal dialysis",
+              "gentamicin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritonitis in peritoneal dialysis",
+              "amikacin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritonitis in peritoneal dialysis",
+              "netilmicin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritonitis in peritoneal dialysis",
+              "cefepime"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritonitis in peritoneal dialysis",
+              "carbapenem"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritonitis in peritoneal dialysis",
+              "imipenem"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritonitis in peritoneal dialysis",
+              "meropenem"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritonitis in peritoneal dialysis",
+              "teicoplanin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritonitis in peritoneal dialysis",
+              "quinolone"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition AND intervention, all years",
+            "terms": [
+              "peritonitis in peritoneal dialysis",
+              "ciprofloxacin"
+            ],
+            "since": null,
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "peritoneal dialysis-associated peritonitis"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "peritoneal dialysis associated peritonitis"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "peritoneal dialysis peritonitis"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "PD-associated peritonitis"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "PD peritonitis"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "PD-related peritonitis"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "peritoneal dialysis-related peritonitis"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "CAPD peritonitis"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          },
+          {
+            "label": "condition, registry window",
+            "terms": [
+              "peritonitis in peritoneal dialysis"
+            ],
+            "since": "2024-01-01",
+            "ok": true,
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false
+          }
+        ],
+        "osf": [
+          {
+            "title": "peritoneal dialysis-associated peritonitis",
+            "since": "2024-01-01",
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false,
+            "ok": true
+          },
+          {
+            "title": "peritoneal dialysis associated peritonitis",
+            "since": "2024-01-01",
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false,
+            "ok": true
+          },
+          {
+            "title": "peritoneal dialysis peritonitis",
+            "since": "2024-01-01",
+            "total_hits": 1,
+            "retrieved": 1,
+            "truncated": false,
+            "ok": true
+          },
+          {
+            "title": "PD-associated peritonitis",
+            "since": "2024-01-01",
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false,
+            "ok": true
+          },
+          {
+            "title": "PD peritonitis",
+            "since": "2024-01-01",
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false,
+            "ok": true
+          },
+          {
+            "title": "PD-related peritonitis",
+            "since": "2024-01-01",
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false,
+            "ok": true
+          },
+          {
+            "title": "peritoneal dialysis-related peritonitis",
+            "since": "2024-01-01",
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false,
+            "ok": true
+          },
+          {
+            "title": "CAPD peritonitis",
+            "since": "2024-01-01",
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false,
+            "ok": true
+          },
+          {
+            "title": "peritonitis in peritoneal dialysis",
+            "since": "2024-01-01",
+            "total_hits": 0,
+            "retrieved": 0,
+            "truncated": false,
+            "ok": true
+          }
+        ],
+        "duplicate_groups": 0,
+        "pubmed": {
+          "query": "(\"peritoneal dialysis-associated peritonitis\"[tiab] OR \"peritoneal dialysis associated peritonitis\"[tiab] OR \"peritoneal dialysis peritonitis\"[tiab] OR \"PD-associated peritonitis\"[tiab] OR \"PD peritonitis\"[tiab] OR \"PD-related peritonitis\"[tiab] OR \"peritoneal dialysis-related peritonitis\"[tiab] OR \"CAPD peritonitis\"[tiab] OR \"peritonitis in peritoneal dialysis\"[tiab]) AND (\"antibiotic\"[tiab] OR \"antibiotics\"[tiab] OR \"antibiotic regimens\"[tiab] OR \"antimicrobial\"[tiab] OR \"intraperitoneal\"[tiab] OR \"vancomycin\"[tiab] OR \"cefazolin\"[tiab] OR \"ceftazidime\"[tiab] OR \"cephalosporin\"[tiab] OR \"cephalosporins\"[tiab] OR \"aminoglycoside\"[tiab] OR \"aminoglycosides\"[tiab] OR \"gentamicin\"[tiab] OR \"amikacin\"[tiab] OR \"netilmicin\"[tiab] OR \"cefepime\"[tiab] OR \"carbapenem\"[tiab] OR \"imipenem\"[tiab] OR \"meropenem\"[tiab] OR \"teicoplanin\"[tiab] OR \"quinolone\"[tiab] OR \"ciprofloxacin\"[tiab]) AND (\"network meta-analysis\"[tiab] OR \"meta-analysis\"[tiab] OR \"systematic review\"[tiab] OR meta-analysis[pt] OR systematic review[pt])",
+          "since": "2023-12-19",
+          "ok": true,
+          "total_hits": 2,
+          "retrieved": 2,
+          "truncated": false
+        },
+        "manual_gates": {
+          "connected_rct_network": null,
+          "transitivity": null,
+          "substantive_novelty": null
+        }
+      },
+      "prospero_hits": [
+        {
+          "accession_number": "CRD42024529667",
+          "title": "Impact of vancomycin level on outcomes in peritoneal dialysis associated peritonitis; a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2024,
+          "record_id": "529667",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42024529667",
+          "registry": "PROSPERO",
+          "overlap": "high",
+          "matched_terms": [
+            "peritoneal dialysis-associated peritonitis",
+            "peritoneal dialysis associated peritonitis",
+            "vancomycin"
+          ],
+          "adjudication": "different",
+          "group": "CRD42024529667",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261616115",
+          "title": "Culture-Negative Peritonitis in Peritoneal Dialysis: A Systematic Review and Meta-Analysis of Clinical Predictors and Diagnostic Practices",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1616115",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261616115",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "peritonitis in peritoneal dialysis"
+          ],
+          "adjudication": null,
+          "group": "CRD420261616115",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261553334",
+          "title": "Prognostic value of the neutrophil-to-lymphocyte ratio for treatment failure in peritoneal dialysis-associated peritonitis: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1553334",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261553334",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "peritoneal dialysis-associated peritonitis",
+            "peritoneal dialysis associated peritonitis"
+          ],
+          "adjudication": null,
+          "group": "CRD420261553334",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261478331",
+          "title": "Clinical Outcomes and Management of Acinetobacter Peritonitis in Peritoneal Dialysis: A Systematic Review and Meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1478331",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261478331",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "peritonitis in peritoneal dialysis"
+          ],
+          "adjudication": null,
+          "group": "CRD420261478331",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261469544",
+          "title": "Polymicrobial Peritonitis in Peritoneal Dialysis: A Systematic Review and Meta-analysis of Epidemiology, Microbiology, Management, and Clinical Outcomes",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1469544",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261469544",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "peritonitis in peritoneal dialysis"
+          ],
+          "adjudication": null,
+          "group": "CRD420261469544",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261428856",
+          "title": "Influencing Factors of Treatment Failure in Peritoneal Dialysis-Associated Peritonitis: A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1428856",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261428856",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "peritoneal dialysis-associated peritonitis",
+            "peritoneal dialysis associated peritonitis"
+          ],
+          "adjudication": null,
+          "group": "CRD420261428856",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261283932",
+          "title": "Risk Factors for Recurrent Peritoneal Dialysis-Associated Peritonitis: A Systematic Review and Meta-Analysis of Global Clinical Evidence",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1283932",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261283932",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "peritoneal dialysis-associated peritonitis",
+            "peritoneal dialysis associated peritonitis"
+          ],
+          "adjudication": null,
+          "group": "CRD420261283932",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261533322",
+          "title": "Roxadustat versus recombinant human erythropoietin for risk of peritonitis in peritoneal dialysis patients: a systematic review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1533322",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261533322",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "peritonitis in peritoneal dialysis"
+          ],
+          "adjudication": null,
+          "group": "CRD420261533322",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261446550",
+          "title": "Risk prediction models for treatment failure in patients with peritoneal dialysis-associated peritonitis: a systematic review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1446550",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261446550",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "peritoneal dialysis-associated peritonitis",
+            "peritoneal dialysis associated peritonitis"
+          ],
+          "adjudication": null,
+          "group": "CRD420261446550",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261440789",
+          "title": "Effectiveness of Digital Health Interventions on Hospitalization, Albumin, and peritonitis in Peritoneal Dialysis Patients: A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1440789",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261440789",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "peritonitis in peritoneal dialysis"
+          ],
+          "adjudication": null,
+          "group": "CRD420261440789",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261345348",
+          "title": "Risk Factors for Peritoneal Dialysis-Associated Peritonitis: A Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1345348",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261345348",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "peritoneal dialysis-associated peritonitis",
+            "peritoneal dialysis associated peritonitis"
+          ],
+          "adjudication": null,
+          "group": "CRD420261345348",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261292764",
+          "title": "Risk Factors Associated with Frequent Peritoneal Dialysis–Associated Peritonitis: A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1292764",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261292764",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "peritoneal dialysis-associated peritonitis",
+            "peritoneal dialysis associated peritonitis"
+          ],
+          "adjudication": null,
+          "group": "CRD420261292764",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420251026911",
+          "title": "Systematic review and meta-analysis of risk factors for peritoneal dialysis-associated peritonitis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1026911",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251026911",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "peritoneal dialysis-associated peritonitis",
+            "peritoneal dialysis associated peritonitis"
+          ],
+          "adjudication": null,
+          "group": "CRD420251026911",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420251237061",
+          "title": "prediction models for treatment failure in peritoneal dialysis -associated peritonitis : a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1237061",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251237061",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "peritoneal dialysis-associated peritonitis",
+            "peritoneal dialysis associated peritonitis"
+          ],
+          "adjudication": null,
+          "group": "CRD420251237061",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420251015527",
+          "title": "Risk Prediction Models for Peritoneal Dialysis-Associated Peritonitis: A Systematic Review and Meta Analysis",
+          "review_status": "Completed",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1015527",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251015527",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "peritoneal dialysis-associated peritonitis",
+            "peritoneal dialysis associated peritonitis"
+          ],
+          "adjudication": null,
+          "group": "CRD420251015527",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42024600089",
+          "title": "Association of hypoalbuminemia with the risk of peritoneal dialysis-associated peritonitis in peritoneal dialysis patients: a meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2024,
+          "record_id": "600089",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42024600089",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "peritoneal dialysis-associated peritonitis",
+            "peritoneal dialysis associated peritonitis",
+            "peritonitis in peritoneal dialysis"
+          ],
+          "adjudication": null,
+          "group": "CRD42024600089",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42024591771",
+          "title": "gastric‐acid suppressants, Proton pump inhibitor and H2 blocker as risk factor for all-cause and enteric peritonitis in peritoneal dialysis patients",
+          "review_status": "Completed",
+          "record_type": "Clinical",
+          "year_first_published": 2024,
+          "record_id": "591771",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42024591771",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "peritonitis in peritoneal dialysis"
+          ],
+          "adjudication": null,
+          "group": "CRD42024591771",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD42024503579",
+          "title": "Influence of climate on the incidence of peritoneal dialysis-associated peritonitis : a meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2024,
+          "record_id": "503579",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42024503579",
+          "registry": "PROSPERO",
+          "overlap": "partial",
+          "matched_terms": [
+            "peritoneal dialysis-associated peritonitis",
+            "peritoneal dialysis associated peritonitis"
+          ],
+          "adjudication": null,
+          "group": "CRD42024503579",
+          "also_registered_as": []
+        },
+        {
+          "accession_number": "CRD420261580856",
+          "title": "Pathogen Distribution and Antimicrobial Resistance in Paediatric Intra-abdominal Infection in East and Southeast Asia: A Systematic Review and Meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1580856",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261580856",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261608602",
+          "title": "Antimicrobial resistance, empiric antibiotic coverage, and outcomes in complicated intra-abdominal infection in low- and middle-income countries: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1608602",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261608602",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261607342",
+          "title": "Microbiological profile and antimicrobial resistance patterns following traumatic hollow viscus injury: A systematic review and meta-analysis.",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1607342",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261607342",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261580460",
+          "title": "Nasal mupirocin versus nasal antiseptics for Staphylococcus aureus decolonization in non-surgical patients: a systematic review and meta-analysis of randomised trials, with a systematic review of economic evaluations",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1580460",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261580460",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261566505",
+          "title": "Efficacy and Safety of Cephalosporins for Bacterial Peritonitis: A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1566505",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261566505",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261544088",
+          "title": "Peritonitis after gastrointestinal endoscopy in patients receiving peritoneal dialysis and the effect of antibiotic prophylaxis: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1544088",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261544088",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261423836",
+          "title": "Clinical outcomes of culture-negative versus culture-positive peritonitis in adults receiving peritoneal dialysis: protocol for a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1423836",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261423836",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261405132",
+          "title": "Role of computed tomography peritoneography in the diagnosis of peritoneal dialysis complications: a systematic literature review.",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1405132",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261405132",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261380036",
+          "title": "Albumin Dosing Strategies in Spontaneous Bacterial Peritonitis: A Systematic Review and Meta-Analysis Comparing Day 1/Day 3 Versus Daily Administration",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1380036",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261380036",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261329285",
+          "title": "Non-albicans Candida peritonitis in patients undergoing peritoneal dialysis: an individual patient-level structured systematic review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1329285",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261329285",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261590116",
+          "title": "Association of blood count-derived inflammatory indices (NLR, PLR, SII, SIRI) with IVF/ICSI outcomes: a systematic review and meta-analysis of prognostic factor studies",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1590116",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261590116",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261580996",
+          "title": "Effectiveness of Patient Education and Self-Management Interventions in Preventing Peritoneal Dialysis–Related Infections: A Systematic Review of Randomized Controlled Trials",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1580996",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261580996",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261562694",
+          "title": "Clinical Significance of Neutrophil-to-Lymphocyte Ratio and Derived Neutrophil-to-Lymphocyte Ratio in Idiopathic Pulmonary Fibrosis: A Systematic Review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1562694",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261562694",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261519286",
+          "title": "Hospitalization and Other Clinical Outcomes With Machine-Connected Remote Patient Monitoring in Adults Receiving Automated Peritoneal Dialysis: A Systematic Review and Meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1519286",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261519286",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261485666",
+          "title": "Effects of dialysis solutions in adults receiving chronic peritoneal dialysis: a systematic review and network meta-analysis of randomized controlled trials",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1485666",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261485666",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261463301",
+          "title": "Predictor Factors of Neurological Complication Associated with Dialysis Disequilibrium Syndrome (DDS): A Systematic Review and Meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1463301",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261463301",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261476479",
+          "title": "Clinical prediction models for thrombocytopenia during linezolid therapy: A systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1476479",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261476479",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261472719",
+          "title": "Epidemiology and etiology of Mycetoma in Iran: A systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1472719",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261472719",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261391223",
+          "title": "Prevalence and clinical characteristics of dialysis-associated headache: a systematic review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1391223",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261391223",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261396050",
+          "title": "Risk factors for urosepsis after flexible ureteroscopy lithotripsy: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1396050",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261396050",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261416038",
+          "title": "Systematic Review and Meta-analysis of Risk Factors for Age-Related Hearing Loss: Focus on Chronic Metabolic Risks",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1416038",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261416038",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251158763",
+          "title": "Dialysis-Related Peritonitis Infections and Seasonal Trends: A Cumulative Prevalence Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1158763",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251158763",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261367269",
+          "title": "Incidence, Risk Factors, and Outcomes of Intracerebral Hemorrhage in Dialysis Patients: A Systematic Literature Review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1367269",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261367269",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420261280123",
+          "title": "Predictive models for peritonitis outcomes in peritoneal dialysis patients: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2026,
+          "record_id": "1280123",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261280123",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251068648",
+          "title": "A Meta-Analysis of Risk Factors and Prediction Models for Infections in Peritoneal Dialysis Patients",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1068648",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251068648",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251055905",
+          "title": "Peritoneal Dialysis-associated versus Spontaneous Bacterial Peritonitis Due to Brucella: A Comprehensive Comparative Review",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1055905",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251055905",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251001036",
+          "title": "Clinical outcomes of tidal automated peritoneal analysis: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1001036",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251001036",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251243302",
+          "title": "Systematic review and meta-analysis of factors influencing frailty in patients undergoing peritoneal dialysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1243302",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251243302",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251242254",
+          "title": "Quality of Life and Outcomes in Assisted Peritoneal Dialysis: A Systematic Review and Meta-Analysis Protocol",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1242254",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251242254",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251173073",
+          "title": "Impact of early peritoneal dialysis in neonatal arterial switch operation: A systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1173073",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251173073",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251141332",
+          "title": "The Ordeal of Peritonitis: A Systematic Review and Qualitative Meta-Synthesis of the Trauma, Uncertainty, and Adaptive Struggles in Peritoneal Dialysis Patients",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1141332",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251141332",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251136244",
+          "title": "Risk Factors for Sarcopenia in Patients with Diabetes Mellitus：a Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1136244",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251136244",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251105563",
+          "title": "Diagnostic accuracy of neutrophil gelatinase–associated lipocalin in peritoneal fluid for early detection of peritonitis: a systematic review and meta-analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1105563",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251105563",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251053306",
+          "title": "The efficacy of oral probiotic, prebiotic and synbiotic supplementation on outcomes in people receiving peritoneal dialysis: A Systematic Review and Meta-Analysis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1053306",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251053306",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD420251019092",
+          "title": "A systematic review of qualitative studies on the experience of peritoneal dialysis patients with peritonitis",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2025,
+          "record_id": "1019092",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420251019092",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42024585903",
+          "title": "宏基因组新一代测序检测腹膜透析相关腹膜炎病原体的临床和诊断价值：系统评价和荟萃分析",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2024,
+          "record_id": "585903",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42024585903",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42023393366",
+          "title": "Stability and compatibility of culture-directed antibiotics in peritoneal dialysis solutions",
+          "review_status": "Completed",
+          "record_type": "Clinical",
+          "year_first_published": 2023,
+          "record_id": "393366",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42023393366",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42022313771",
+          "title": "Optimal antimicrobial for complicated abdominal infection:A systematic review and network meta-analysis of randomized controlled trials",
+          "review_status": "Completed",
+          "record_type": "Clinical",
+          "year_first_published": 2022,
+          "record_id": "313771",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42022313771",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        },
+        {
+          "accession_number": "CRD42017060657",
+          "title": "Exit site infection and peritonitis rates in peritoneal dialysis patients treated with prophylactic topical antibiotics versus no antibiotics: a systematic review of the literature in the context of a single centre’s clinical experience",
+          "review_status": "Ongoing",
+          "record_type": "Clinical",
+          "year_first_published": 2017,
+          "record_id": "60657",
+          "url": "https://www.crd.york.ac.uk/PROSPERO/view/CRD42017060657",
+          "registry": "PROSPERO",
+          "overlap": "low",
+          "matched_terms": [],
+          "adjudication": null
+        }
+      ],
+      "inplasy_hits": [],
+      "osf_hits": [
+        {
+          "accession_number": "OSF:9pc8v",
+          "title": "Animal-associated peritoneal dialysis peritonitis: recovery and reanalysis protocol for a systematic review of published individual cases",
+          "review_status": "registered",
+          "year_first_published": 2026,
+          "date": "2026-11-24",
+          "template": "OSF Preregistration",
+          "is_review": true,
+          "url": "https://osf.io/9pc8v/",
+          "registry": "OSF",
+          "overlap": "partial",
+          "matched_terms": [
+            "peritoneal dialysis peritonitis"
+          ],
+          "adjudication": null,
+          "group": "OSF:9pc8v",
+          "also_registered_as": []
+        }
+      ],
+      "pubmed_hits": [
+        {
+          "pmid": "38697695",
+          "title": "The efficacy of fluconazole for anti-fungal prophylaxis in peritoneal dialysis patients: A systematic review and meta-analysis.",
+          "journal": "Nefrologia (Engl Ed)",
+          "pubdate": "2024/03/01 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38697695/",
+          "overlap": "low",
+          "matched_terms": [],
+          "is_nma": false,
+          "adjudication": null
+        },
+        {
+          "pmid": "39609738",
+          "title": "Systematic literature review of the diagnosis, prognosis, and treatment of peritoneal dialysis-related infection caused by nontuberculous mycobacteria.",
+          "journal": "BMC Nephrol",
+          "pubdate": "2024/11/28 00:00",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39609738/",
+          "overlap": "low",
+          "matched_terms": [],
+          "is_nma": false,
+          "adjudication": null
+        }
+      ],
+      "similar_reviews": [],
+      "active_competitors": [],
+      "equivalent_reviews": [],
+      "needs_adjudication": [],
+      "latest_review": null
+    }
+  ]
+}

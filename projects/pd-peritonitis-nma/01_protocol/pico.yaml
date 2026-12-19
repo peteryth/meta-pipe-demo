@@ -1,0 +1,98 @@
+population:
+  description: "Patients on chronic peritoneal dialysis (CAPD or APD) with an episode of bacterial PD-associated peritonitis treated empirically before culture results"
+  age_range: "All ages (adults and children); paediatric trials analysed in a sensitivity analysis (D004, awaiting user confirmation)"
+  condition: "PD-associated peritonitis (ISPD 2022 definition: >=2 of abdominal pain/cloudy effluent, effluent WBC >100/uL with >50% PMN, positive effluent culture)"
+intervention:
+  description: "Empirical antibiotic regimens given intraperitoneally (IP), e.g. glycopeptide (vancomycin, teicoplanin) or first-generation cephalosporin (cefazolin, cephalothin) for Gram-positive cover, combined with ceftazidime, cefepime, an aminoglycoside (gentamicin, tobramycin, netilmicin, amikacin) or a carbapenem for Gram-negative cover; or IP monotherapy (cefepime, carbapenem, glycopeptide, cephalosporin)"
+comparison:
+  description: "Any other empirical antibiotic regimen (IP, IV or oral) in the same trial; network reference provisionally first-generation cephalosporin + aminoglycoside (D006)"
+outcomes:
+  primary:
+    - name: "Complete cure"
+      type: "binary"
+      unit: "RR with 95% CI / 95% CrI"
+  secondary:
+    - name: "Primary response (effluent WBC <100/uL by day 10)"
+      type: "binary"
+      unit: "RR"
+    - name: "Treatment failure (refractory peritonitis)"
+      type: "binary"
+      unit: "RR"
+    - name: "Relapse"
+      type: "binary"
+      unit: "RR"
+    - name: "Catheter removal"
+      type: "binary"
+      unit: "RR"
+    - name: "Permanent transfer to haemodialysis"
+      type: "binary"
+      unit: "RR"
+    - name: "Peritonitis-related or all-cause death"
+      type: "binary"
+      unit: "RR"
+    - name: "Adverse events (ototoxicity, nephrotoxicity / loss of residual kidney function, any drug-related AE)"
+      type: "binary"
+      unit: "RR"
+setting:
+  timeframe: "Database inception to search date (no date limit)"
+  geography: "Global"
+study_types:
+  include:
+    - "Randomised controlled trials (parallel; episode- or patient-randomised) comparing >=2 empirical antibiotic regimens, at least one given IP"
+  exclude:
+    - "Non-randomised, quasi-randomised and observational studies"
+    - "Prophylaxis trials (exit-site care, pre-procedure antibiotics, antifungal prophylaxis)"
+    - "Culture-directed or organism-specific treatment trials (e.g. S. aureus or Pseudomonas only)"
+    - "Trials of adjuncts only (urokinase, lavage, IVIG) with identical antibiotics in all arms"
+    - "Same regimen differing only in dose, schedule or duration (kept for a separate dosing sub-analysis, D007)"
+    - "Fungal, tuberculous or spontaneous bacterial peritonitis (non-PD)"
+analysis_type:
+  preliminary: "nma_candidate"
+  confirmed: ""
+  confirmation_stage: ""
+  rationale: "Many distinct empirical regimens compared in small head-to-head RCTs; no single common comparator, connectivity uncertain"
+  single_arm_proportion: "0% (RCTs only)"
+  transitivity_plausible: "uncertain"
+  network_connected: "unknown"
+registration:
+  status: "pending"
+  registry: "PROSPERO"
+  id: ""
+  date: ""
+estimand:
+  target_population: "Patients on PD with bacterial peritonitis as enrolled in the trials; era (pre/post-2000) and dialysis modality checked as effect modifiers"
+  summary_measure: "RR (marginal, per randomised episode)"
+  intercurrent_events: "treatment policy (regimen switches after culture results are part of the randomised strategy)"
+  scale_of_interpretation: "relative effect, with absolute risk per 1,000 (baseline risk: reference arm of included trials)"
+  mid:
+    value: "none"
+    source: "No published MID for cure in PD peritonitis; see analysis_plan mid_reason"
+  pre_specified_effect_modifiers: ["trial era (before/after 2000)", "CAPD vs APD", "paediatric vs adult", "IP dosing (continuous vs intermittent)", "proportion of Gram-negative / culture-negative episodes", "MRSA prevalence"]
+
+analysis_plan:
+  reference: "First-generation cephalosporin + aminoglycoside (provisional; fixed at node definition after screening)"
+  outcomes:
+    - name: "complete cure"
+      measure: RR
+      mid: none
+      mid_reason: "No minimal important difference has been published for cure of PD peritonitis; results are read against no effect and reported as absolute differences per 1,000"
+    - name: "treatment failure"
+      measure: RR
+      mid: none
+      mid_reason: "Not prespecified in the literature; read against no effect"
+    - name: "catheter removal"
+      measure: RR
+      mid: none
+      mid_reason: "Not prespecified in the literature; read against no effect"
+  timepoints:
+    applicable: false
+    reason: "Episode-level outcomes assessed once per episode at completion of therapy plus the ISPD relapse window (4 weeks); each trial's outcome definition and follow-up recorded in 05_extraction"
+  harms_outcomes: ["ototoxicity", "nephrotoxicity or loss of residual kidney function", "any drug-related adverse event"]
+  restrictions: ["paediatric_only", "apd_only"]
+  software: "R, gemtc (Bayesian NMA), netmeta (frequentist sensitivity, evidence profile)"
+
+certainty:
+  framework: "CINeMA"
+  nma_conclusions: "minimally contextualised"
+  rob_tool: "RoB 2"
+  rob_me: true
