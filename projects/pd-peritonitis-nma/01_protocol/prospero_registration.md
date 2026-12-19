@@ -1,8 +1,8 @@
 # PROSPERO Registration Draft — pd-peritonitis-nma
 
 Drafted 2026-12-19 from `pico.yaml`, `eligibility.md`, `outcomes.md`, `search-plan.md` and `decision-log.md`.
-Paste each section into the matching PROSPERO field. Items marked **[YOU]** need your details; items marked
-**[CONFIRM]** follow defaults that still await your confirmation (decision log D003–D005).
+Paste each section into the matching PROSPERO field. Items marked **[YOU]** need your details. Search scope, population and dates
+were confirmed on 2026-12-19 (decision log D003–D005).
 Register **before** running the formal search (strict mode).
 
 ---
@@ -17,11 +17,11 @@ Same as above (English).
 
 ## 3. Anticipated or actual start date
 
-2027-01-04 **[CONFIRM]**
+2027-01-04
 
 ## 4. Anticipated completion date
 
-2027-09-30 **[CONFIRM]**
+2027-09-30
 
 ## 5. Stage of review at time of registration
 
@@ -62,7 +62,7 @@ In patients receiving peritoneal dialysis who develop bacterial peritonitis, wha
 
 ## 15. Searches
 
-We will search MEDLINE (via PubMed), Scopus and the Cochrane Central Register of Controlled Trials (CENTRAL), and Embase if institutional access is available **[CONFIRM]**, from inception to the search date, without language restrictions **[CONFIRM]**. The search combines terms for peritonitis, peritoneal dialysis, antibiotics (class names and individual agents) and a sensitive RCT filter. We will also search ClinicalTrials.gov and the WHO ICTRP for unpublished and ongoing trials, screen the reference lists of included trials, the 2014 Cochrane review of treatment for PD-associated peritonitis and the ISPD 2022 peritonitis guideline, and run forward citation tracking of included trials. The searches will be re-run before the final analysis.
+We will search MEDLINE (via PubMed), Scopus and the Cochrane Central Register of Controlled Trials (CENTRAL), and Embase if institutional access is available, from inception to the search date, without language restrictions. The search combines terms for peritonitis, peritoneal dialysis, antibiotics (class names and individual agents) and a sensitive RCT filter. We will also search ClinicalTrials.gov and the WHO ICTRP for unpublished and ongoing trials, screen the reference lists of included trials, the 2014 Cochrane review of treatment for PD-associated peritonitis and the ISPD 2022 peritonitis guideline, and run forward citation tracking of included trials. The searches will be re-run before the final analysis.
 
 ## 16. URL to search strategy
 
@@ -85,7 +85,7 @@ Peritoneal dialysis-associated peritonitis: infection of the peritoneal cavity i
 
 ## 18. Participants/population
 
-Inclusion: patients of any age **[CONFIRM]** on chronic peritoneal dialysis (CAPD or APD) with an episode of bacterial PD-associated peritonitis (ISPD definition, or the trial's own definition where it is close to ISPD).
+Inclusion: patients of any age on chronic peritoneal dialysis (CAPD or APD) with an episode of bacterial PD-associated peritonitis (ISPD definition, or the trial's own definition where it is close to ISPD).
 Exclusion: fungal, tuberculous or mycobacterial peritonitis; spontaneous bacterial peritonitis outside PD; trials restricted to a single organism or to culture-directed therapy.
 
 ## 19. Intervention(s), exposure(s)

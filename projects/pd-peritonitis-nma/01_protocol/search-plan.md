@@ -1,6 +1,6 @@
 # Search Plan
 
-## Databases (D003 — awaiting user confirmation)
+## Databases (D003)
 
 | Database | Priority | Notes |
 |---|---|---|

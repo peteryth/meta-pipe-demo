@@ -17,11 +17,11 @@
 
 ### D002: Study design — RCTs only (2026-12-19, user decision)
 
-### D003: Databases — PubMed, Scopus, CENTRAL (+ Embase if access) (assumed default, awaiting user confirmation)
+### D003: Databases — PubMed, Scopus, CENTRAL (+ Embase if access) (confirmed by user 2026-12-19)
 
-### D004: Population — all ages, paediatric trials in sensitivity analysis (assumed default, awaiting user confirmation)
+### D004: Population — all ages, paediatric trials in sensitivity analysis (confirmed by user 2026-12-19)
 
-### D005: No date or language limits (assumed default, awaiting user confirmation)
+### D005: No date or language limits (confirmed by user 2026-12-19)
 
 ### D006: Primary outcome complete cure (ISPD 2022); reference node first-gen cephalosporin + aminoglycoside (provisional, set at node definition)
 

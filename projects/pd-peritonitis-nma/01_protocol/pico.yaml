@@ -1,6 +1,6 @@
 population:
   description: "Patients on chronic peritoneal dialysis (CAPD or APD) with an episode of bacterial PD-associated peritonitis treated empirically before culture results"
-  age_range: "All ages (adults and children); paediatric trials analysed in a sensitivity analysis (D004, awaiting user confirmation)"
+  age_range: "All ages (adults and children); paediatric trials analysed in a sensitivity analysis (D004)"
   condition: "PD-associated peritonitis (ISPD 2022 definition: >=2 of abdominal pain/cloudy effluent, effluent WBC >100/uL with >50% PMN, positive effluent culture)"
 intervention:
   description: "Empirical antibiotic regimens given intraperitoneally (IP), e.g. glycopeptide (vancomycin, teicoplanin) or first-generation cephalosporin (cefazolin, cephalothin) for Gram-positive cover, combined with ceftazidime, cefepime, an aminoglycoside (gentamicin, tobramycin, netilmicin, amikacin) or a carbapenem for Gram-negative cover; or IP monotherapy (cefepime, carbapenem, glycopeptide, cephalosporin)"
