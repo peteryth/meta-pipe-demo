@@ -1,0 +1,10 @@
+database,retrieved,log_path
+pubmed,1730,projects/pd-peritonitis-nma/02_search/round-01/log.md
+scopus,NA,projects/pd-peritonitis-nma/02_search/round-01/scopus.log
+embase,NA,projects/pd-peritonitis-nma/02_search/round-01/embase.log
+cochrane,NA,projects/pd-peritonitis-nma/02_search/round-01/cochrane.log
+ctgov,11,projects/pd-peritonitis-nma/02_search/round-01/ctgov_log.txt
+zotero,NA,projects/pd-peritonitis-nma/02_search/round-01/zotero.log
+cinahl,NA,projects/pd-peritonitis-nma/02_search/round-01/cinahl.log
+central,NA,projects/pd-peritonitis-nma/02_search/round-01/central.log
+total,1741,-

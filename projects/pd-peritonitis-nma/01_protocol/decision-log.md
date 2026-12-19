@@ -27,6 +27,12 @@
 
 ### D007: Dose/schedule/duration-only comparisons excluded from the main network; summarised separately if >=3 trials
 
+### D008: Round-01 search — PubMed + ClinicalTrials.gov only (2026-12-19, user decision)
+- No Scopus API key yet. The pipeline minimum (PubMed + Scopus) is not met; Scopus to be added as a later round before screening is finalised, or the omission disclosed as a limitation.
+
+### D009: Search run before PROSPERO registration (2026-12-19, user decision)
+- Deviation from strict mode. Register as soon as possible, state the search date honestly in PROSPERO field 5 (searches started), and disclose in Methods.
+
 ## Assumptions
 1. Outcome definitions in older trials can be mapped to ISPD 2022 terms; unmappable ones flagged.
 2. Episode-randomised data are analysed per episode.

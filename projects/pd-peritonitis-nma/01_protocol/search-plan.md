@@ -11,6 +11,10 @@
 | ClinicalTrials.gov, WHO ICTRP | Supplementary | Unpublished / ongoing trials |
 | Cochrane 2014 review (PMID 24771351) | Reference check | Its included-trial list is screened in full |
 
+## Round-01 status (2026-12-19)
+
+Run: PubMed (1,730) + ClinicalTrials.gov (11) = 1,741 unique records. Scopus pending an API key (D008). The final PubMed string is in `02_search/round-01/queries.txt` (more sensitive than the draft below: Cochrane-style RCT filter, more drug names).
+
 ## PubMed draft string
 
 ```

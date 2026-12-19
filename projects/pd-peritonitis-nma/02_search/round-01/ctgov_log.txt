@@ -1,0 +1,8 @@
+date: 2026-12-19T07:21:50.672326Z
+endpoint: https://clinicaltrials.gov/api/v2/studies
+params: {"query.cond": "peritonitis AND peritoneal dialysis", "query.intr": "antibiotic OR vancomycin OR cefazolin OR ceftazidime OR cefepime OR gentamicin OR amikacin OR aminoglycoside OR cephalosporin OR imipenem OR meropenem OR teicoplanin", "filter.advanced": "AREA[DesignAllocation]RANDOMIZED"}
+total_count: 11
+retrieved: 11
+bib_entries: 11
+page_size: 100
+max_pages: 50

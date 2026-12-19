@@ -1,0 +1,4547 @@
+{
+  "endpoint": "https://clinicaltrials.gov/api/v2/studies",
+  "params": {
+    "query.cond": "peritonitis AND peritoneal dialysis",
+    "query.intr": "antibiotic OR vancomycin OR cefazolin OR ceftazidime OR cefepime OR gentamicin OR amikacin OR aminoglycoside OR cephalosporin OR imipenem OR meropenem OR teicoplanin",
+    "filter.advanced": "AREA[DesignAllocation]RANDOMIZED"
+  },
+  "total_count": 11,
+  "retrieved": 11,
+  "timestamp": "2026-12-19T07:21:50.672326Z",
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT04077996",
+          "orgStudyIdInfo": {
+            "id": "01APDPERITONITIS"
+          },
+          "organization": {
+            "fullName": "Universidad de Colima",
+            "class": "OTHER"
+          },
+          "briefTitle": "Treatment of Peritonitis in Automated Peritoneal Dialysis",
+          "officialTitle": "Randomized Multicentric Clinical Trial, Efficcacy of the Treatment Application on Peritonitis in Automated Peritoneal Dialysis (APD); Comparision Between APD Versus Ambulatory Dialysis."
+        },
+        "statusModule": {
+          "statusVerifiedDate": "2025-03",
+          "overallStatus": "COMPLETED",
+          "expandedAccessInfo": {
+            "hasExpandedAccess": false
+          },
+          "startDateStruct": {
+            "date": "2019-07-01",
+            "type": "ACTUAL"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2021-07-30",
+            "type": "ACTUAL"
+          },
+          "completionDateStruct": {
+            "date": "2022-08-30",
+            "type": "ACTUAL"
+          },
+          "studyFirstSubmitDate": "2019-09-01",
+          "studyFirstSubmitQcDate": "2019-09-03",
+          "studyFirstPostDateStruct": {
+            "date": "2019-09-04",
+            "type": "ACTUAL"
+          },
+          "resultsFirstSubmitDate": "2024-08-14",
+          "resultsFirstSubmitQcDate": "2025-03-24",
+          "resultsFirstPostDateStruct": {
+            "date": "2025-03-26",
+            "type": "ACTUAL"
+          },
+          "lastUpdateSubmitDate": "2025-03-24",
+          "lastUpdatePostDateStruct": {
+            "date": "2025-03-26",
+            "type": "ACTUAL"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "responsibleParty": {
+            "type": "PRINCIPAL_INVESTIGATOR",
+            "investigatorFullName": "J JESUS VENEGAS, D. Sc.",
+            "investigatorTitle": "Master Degree",
+            "investigatorAffiliation": "Universidad de Colima"
+          },
+          "leadSponsor": {
+            "name": "Universidad de Colima",
+            "class": "OTHER"
+          },
+          "collaborators": [
+            {
+              "name": "Instituto Mexicano del Seguro Social",
+              "class": "OTHER_GOV"
+            }
+          ]
+        },
+        "oversightModule": {
+          "oversightHasDmc": true,
+          "isFdaRegulatedDrug": false,
+          "isFdaRegulatedDevice": false,
+          "isUsExport": false
+        },
+        "descriptionModule": {
+          "briefSummary": "The main infectious complication of peritoneal dialysis (PD) is bacterial peritonitis, which increases morbidity, mortality and conversion to hemodialysis.\n\nIn Mexico, 485 patients per million people undergo PD. The Mexican Institute of Social Security (IMSS) reported 55,101 patients with kidney failure, 59% on PD. Automated PD (APD) has contributed by reducing peritonitis. The treatment of peritonitis in APD is carried out by changing to continuous ambulatory peritoneal dialysis (CAPD) or by adding a CAPD/day replacement, increasing costs and delaying treatment. OBJECTIVE: To compare the efficacy of peritonitis antibiotic treatment applied in a DPA bag versus applied in a CAPD/day replacement plus APD in IMSS beneficiaries. MATERIAL AND METHODS: A non-inferiority, multicenter clinical trial was carried out with patients\\> 18 years of age in APD with peritonitis. Group 1 (g1) receives antibiotics in DPA bags, group 2 (g2) receives antibiotics in a CAPD / day exchange plus APD. The antibiotics applied were ceftazidime 1500 mg / day 14 days and vancomycin 20 mg / kg every 3 days, 5 doses adjusted according to culture, followed by cytology every 48 hours until clinical resolution. Considering resolved peritonitis when symptoms disappeared and white blood cells \\<100 cells / mm3 were obtained in cytology. The Research and Ethics Committee approved the study. Relative risk (RR), relative risk reduction (RRR) were calculated. The Chi squared test, Student's t test, non-inferiority analysis was calculated considering p \\<0.05 significant, SPSS 24 and Epi Info were used.",
+          "detailedDescription": "GENERAL DESCRIPTION OF THE STUDY.\n\nPROCEDURES:\n\nPatients with peritonitis (clinical, cytological sample with leukocytes \\>100/\u03bcL, and \\>50% Polymorphonuclear, taken from a dialysis exchange with 2 to 4 h of stay in the cavity, gram positive or positive culture of dialysis fluid) in Automated peritoneal dialysis of the general hospitals of the Mexican Institute zone Social Security No. 1, 10 and subzone 4 in the state of Colima. Two groups each of 32 patients were forming. Both created treatment groups received antibiotic management based on a double antibiotic scheme with Vancomycin and Ceftazidime via intraperitoneal (IP), the difference was for the treatment group (group 1) the application of the antibiotic through the 6L bags in APD through the cycler machine versus for the control group (group 2) the addition of a manual exchange (CAPD) of 6 hours of stay in extra cavity during the day for the application of the antibiotic plus the\n\nUsual APD at night, the management of peritonitis in each group was established according to the following way:\n\n* Group 1: IP antibiotic treatment applied inside DPA bags. Applied Vancomycin-based antibiotic 20 mg/kg every 72 hours (3 days) applied to bags of DPA (50% in each bag of the total dose) in night exchange every 3 days completing 5 doses, and Ceftazidime 1500mg applied in bags of DPA (50% in each bag of the total dose) each day for 14 days.\n* Group 2: IP antibiotic treatment applied to one manual exchange (CAPD) per day, with a stay of 6 hours plus usual DPA programmed at night. The dose administered was Vancomycin 20 mg/kg every 72 hours (3 days) completing 5 dose, and Ceftazidime 1500 mg/day in a manual exchange with a stay of 6 hours for 14 days plus the usual prescribed DPA at night.\n* Both groups received training and reviewed the correct application of the antibiotic by the nursing staff of the peritoneal dialysis service during hospitalization or at appointments in the peritoneal dialysis program.\n* The researchers and staff of the dialysis program maintained a follow-up of the cases during their stay in hospital, through home visits, phone call and check-up medical appointment.\n\nPatients and relatives were informed in detail about the research project companions mentioning the objectives, risks and benefits of this, their Authorization for inclusion in the study by signing an endorsed informed consent by the national ethics and research committee of the IMSS. Through direct interview and review of the medical record, general and demographic data, data on associated pathologies, comorbidities, time in management with peritoneal dialysis, time of APD management, number of peritoneal catheters placed, APD prescription, diuresis residual, dose of erythropoietin, onset of the clinical picture of peritonitis, as well as the characteristics of the initial frame, time elapsed from the beginning of the frame to the performance of cytology. Possible triggering causes of the symptoms of peritonitis, the peritoneal dialysis technique was verified, other probable sites of infection and close contact was maintained with the medical team in charge of managing the cases hospitalized. After the diagnosis or suspicion of the case of peritonitis, a culture of fluid was taken from dialysis (LD) without antibiotics, and was reviewed at 48 and 72 h and 5 days after starting the treatment, collecting the report with corresponding antibiogram. Cultivation was the basis for making the decision to change the antibiotic according to the sensitivity and reported resistance. All patients underwent fluid cytology controls.\n\nof PD every 48 hours in hospitalization or by scheduled appointment to PD programs from each hospital. The cytological ones were obtained from a manual exchange (CAPD) with 2 to 4 hours of stay in the cavity without antibiotics to determine the evolution of the symptoms of peritonitis. Through the cytological results and the clinical characteristics, the resolution of the peritonitis. At the beginning and at the end of the peritonitis, biochemical studies were performed: complete blood count (CBC), blood chemistry (QS), serum electrolytes (Na, K, Cl), general urinalysis (EGO) in case of residual urine, culture of site discharge catheter insertion in case of presenting and culture of peritoneal dialysis fluid.\n\nRecorded the clinical features of peritonitis (cloudy PD fluid, abdominal pain, nause)."
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Secondary Peritonitis"
+          ],
+          "keywords": [
+            "PERITONITIS",
+            "AUTOMATED PERITONEAL DIALYSIS",
+            "TREATMENT OF PERITONITIS"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "interventionModelDescription": "Patients will be randomly through table of random numbers, and divided to form two treatment groups with 32 patients per group. One of which will be a APD and the other a CAPD + APD. The initial antibiotic scheme will be applied to both groups continuously based on: ceftazidime (1500-2000mg/day) and vancomycin (20mg/kg every 3 days) according to current management guidelines;",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "SINGLE",
+              "maskingDescription": "the outcomes assessor will mask to do statistical analisis",
+              "whoMasked": [
+                "OUTCOMES_ASSESSOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 64,
+            "type": "ACTUAL"
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Peritonitis treatment with one exchange in CAPD",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "This group will receive peritonitis treatment with one exchange on Continuous Ambulatory Peritoneal Dialysis per day. The initial antibiotic scheme will be with ceftazidime (1500mg/day) and vancomycin (20mg/kg every 3 days) according to current management guidelines; adjusting the management according to the result of the culture, completing the antibiotic scheme for 14 to 21 days.",
+              "interventionNames": [
+                "Device: Peritonitis treatment with one exchange in CAPD"
+              ]
+            },
+            {
+              "label": "Peritonitis treatment placed in APD",
+              "type": "EXPERIMENTAL",
+              "description": "This group will receive peritonitis treatment placed in Automated Peritoneal Dialysis. The initial antibiotic scheme will be with ceftazidime (1500mg/day) and vancomycin (20mg/kg every 3 days); adjusting the management according to the result of the culture, completing the antibiotic scheme for 14 to 21 days.",
+              "interventionNames": [
+                "Device: Peritonitis treatment placed in APD"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DEVICE",
+              "name": "Peritonitis treatment placed in APD",
+              "description": "Antibiotic treatment of peritontiis placed in bags of Automated peritoneal dialysis.",
+              "armGroupLabels": [
+                "Peritonitis treatment placed in APD"
+              ]
+            },
+            {
+              "type": "DEVICE",
+              "name": "Peritonitis treatment with one exchange in CAPD",
+              "description": "Antibiotic treatment of peritontiis placed in one bag of Continuos ambulatory peritoneal dialysis per 6 hours each day.",
+              "armGroupLabels": [
+                "Peritonitis treatment with one exchange in CAPD"
+              ]
+            }
+          ]
+        },
+        "outcomesModule": {
+          "primaryOutcomes": [
+            {
+              "measure": "Peritonitis Resolved",
+              "description": "We consider the problem resolved when symptoms (nausea, vomiting, abdominal pain, fever, turbid fluid) have disappeared and negative cytology has been obtained (leukocytes \\<100 cells/mm3)",
+              "timeFrame": "14 to 21 days"
+            }
+          ],
+          "secondaryOutcomes": [
+            {
+              "measure": "Death of Patient",
+              "description": "Total number and percentage of patients",
+              "timeFrame": "21 days"
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* \\> 18 years in Automated Peritoneal Dialysis.\n* Patients in the Hospital General 1, 10 and sub-zone 4 of Colima.\n* Patients with diagnosis of peritonitis (abdominal pain, fever, vomiting, nausea, turbid fluid, cytologic with leukocytes \\>100 cells/mm3, polymorphonuclear \\>50%).\n* Functional catheter.\n* Signed informed consent of acceptance to participate in the study.\n\nExclusion Criteria:\n\n* Patients allergic to vancomicyn.\n* Patients allergic to ceftazidime.\n* Patients with Intestinal perforation.\n* Patients with abdominal cavity classified as unfit to PD.",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "maximumAge": "80 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "contactsLocationsModule": {
+          "overallOfficials": [
+            {
+              "name": "Benjamin Trujillo, DS",
+              "affiliation": "Universidad de Colima",
+              "role": "STUDY_DIRECTOR"
+            }
+          ],
+          "locations": [
+            {
+              "facility": "Hgz 10 Instituto Mexicano Del Seguro Social",
+              "city": "Manzanillo",
+              "state": "Colima",
+              "zip": "28100",
+              "country": "Mexico",
+              "geoPoint": {
+                "lat": 19.11695,
+                "lon": -104.34214
+              }
+            },
+            {
+              "facility": "Hgsz 4 Instituto Mexicano Del Seguro Social",
+              "city": "Tecom\u00e1n",
+              "state": "Colima",
+              "zip": "28100",
+              "country": "Mexico",
+              "geoPoint": {
+                "lat": 18.91614,
+                "lon": -103.87713
+              }
+            },
+            {
+              "facility": "Hgz 1 Instituto Mexicano Del Seguro Social",
+              "city": "Colima",
+              "zip": "28979",
+              "country": "Mexico",
+              "geoPoint": {
+                "lat": 19.24473,
+                "lon": -103.7127
+              }
+            }
+          ]
+        },
+        "referencesModule": {
+          "references": [
+            {
+              "pmid": "28153192",
+              "type": "BACKGROUND",
+              "citation": "Li PK, Kwong VW. Current Challenges and Opportunities in PD. Semin Nephrol. 2017 Jan;37(1):2-9. doi: 10.1016/j.semnephrol.2016.10.002."
+            },
+            {
+              "pmid": "27282851",
+              "type": "BACKGROUND",
+              "citation": "Li PK, Szeto CC, Piraino B, de Arteaga J, Fan S, Figueiredo AE, Fish DN, Goffin E, Kim YL, Salzer W, Struijk DG, Teitelbaum I, Johnson DW. ISPD Peritonitis Recommendations: 2016 Update on Prevention and Treatment. Perit Dial Int. 2016 Sep 10;36(5):481-508. doi: 10.3747/pdi.2016.00078. Epub 2016 Jun 9. No abstract available."
+            },
+            {
+              "pmid": "20558813",
+              "type": "BACKGROUND",
+              "citation": "Ruger W, van Ittersum FJ, Comazzetto LF, Hoeks SE, ter Wee PM. Similar peritonitis outcome in CAPD and APD patients with dialysis modality continuation during peritonitis. Perit Dial Int. 2011 Jan-Feb;31(1):39-47. doi: 10.3747/pdi.2009.00235. Epub 2010 Jun 17."
+            },
+            {
+              "pmid": "12227392",
+              "type": "BACKGROUND",
+              "citation": "Fielding RE, Clemenger M, Goldberg L, Brown EA. Treatment and outcome of peritonitis in automated peritoneal dialysis, using a once-daily cefazolin-based regimen. Perit Dial Int. 2002 May-Jun;22(3):345-9."
+            },
+            {
+              "pmid": "24626434",
+              "type": "BACKGROUND",
+              "citation": "Lan PG, Johnson DW, McDonald SP, Boudville N, Borlace M, Badve SV, Sud K, Clayton PA. The association between peritoneal dialysis modality and peritonitis. Clin J Am Soc Nephrol. 2014 Jun 6;9(6):1091-7. doi: 10.2215/CJN.09730913. Epub 2014 Mar 13."
+            },
+            {
+              "pmid": "24385333",
+              "type": "BACKGROUND",
+              "citation": "de Moraes TP, Olandoski M, Caramori JC, Martin LC, Fernandes N, Divino-Filho JC, Pecoits-Filho R, Barretti P. Novel predictors of peritonitis-related outcomes in the BRAZPD cohort. Perit Dial Int. 2014 Mar-Apr;34(2):179-87. doi: 10.3747/pdi.2012.00333. Epub 2014 Jan 2."
+            },
+            {
+              "pmid": "27435043",
+              "type": "BACKGROUND",
+              "citation": "El-Reshaid W, Al-Disawy H, Nassef H, Alhelaly U. Comparison of peritonitis rates and patient survival in automated and continuous ambulatory peritoneal dialysis: a 10-year single center experience. Ren Fail. 2016 Sep;38(8):1187-92. doi: 10.1080/0886022X.2016.1209025. Epub 2016 Jul 19."
+            },
+            {
+              "pmid": "18379553",
+              "type": "BACKGROUND",
+              "citation": "Sanchez AR, Madonia C, Rascon-Pacheco RA. Improved patient/technique survival and peritonitis rates in patients treated with automated peritoneal dialysis when compared to continuous ambulatory peritoneal dialysis in a Mexican PD center. Kidney Int Suppl. 2008 Apr;(108):S76-80. doi: 10.1038/sj.ki.5002606."
+            },
+            {
+              "pmid": "27738089",
+              "type": "BACKGROUND",
+              "citation": "Peerapornratana S, Chariyavilaskul P, Kanjanabuch T, Praditpornsilpa K, Eiam-Ong S, Katavetin P. Short-Dwell Cycling Intraperitoneal Cefazolin Plus Ceftazidime in Peritoneal Dialysis Patients. Perit Dial Int. 2017 Mar-Apr;37(2):218-224. doi: 10.3747/pdi.2015.00300. Epub 2016 Oct 13."
+            },
+            {
+              "pmid": "27147292",
+              "type": "BACKGROUND",
+              "citation": "Deslandes G, Gregoire M, Bouquie R, Le Marec A, Allard S, Dailly E, Pineau A, Allain-Launay E, Jolliet P, Roussey G, Navas D. Stability and Compatibility of Antibiotics in Peritoneal Dialysis Solutions Applied to Automated Peritoneal Dialysis in The Pediatric Population. Perit Dial Int. 2016 11-12;36(6):676-679. doi: 10.3747/pdi.2015.00018. Epub 2016 May 4."
+            },
+            {
+              "pmid": "21242698",
+              "type": "BACKGROUND",
+              "citation": "Odudu A, Wilkie M. Controversies in the management of infective complications of peritoneal dialysis. Nephron Clin Pract. 2011;118(3):c301-8. doi: 10.1159/000322227. Epub 2011 Jan 14."
+            },
+            {
+              "pmid": "40867942",
+              "type": "DERIVED",
+              "citation": "Venegas-Ramirez J, Trujillo-Hernandez B, Castillon-Flores CC, Landin-Herrera FJ, Herrera-Oliva E, Calvo-Soto P, Tapia-Vargas R, Figueroa-Gutierrez A, Rios-Bracamontes EF, Espinoza-Mejia KE, Jimenez-Vieyra IA, Bermudez-Aceves LA, Avila-Flores BJ, Murillo-Zamora E. Simplifying Antibiotic Management of Peritonitis in APD: Evidence from a Non-Inferiority Randomized Trial. Antibiotics (Basel). 2025 Jul 24;14(8):747. doi: 10.3390/antibiotics14080747."
+            }
+          ]
+        },
+        "ipdSharingStatementModule": {
+          "ipdSharing": "NO"
+        }
+      },
+      "resultsSection": {
+        "participantFlowModule": {
+          "recruitmentDetails": "71 patients were diagnosed with peritonitis. 7 patients were excluded because, 5 patients did not meet criteria and 2 voluntary abandonment",
+          "groups": [
+            {
+              "id": "FG000",
+              "title": "Peritonitis Treatment With One Exchange in CAPD",
+              "description": "32 patients in This group will receive peritonitis treatment with one exchange on Continuous Ambulatory Peritoneal Dialysis per day. The initial antibiotic scheme will be with ceftazidime (1500mg/day) and vancomycin (20mg/kg every 3 days) according to current management guidelines; adjusting the management according to the result of the culture, completing the antibiotic scheme for 14 to 21 days.\n\nPeritonitis treatment with one exchange in CAPD: Antibiotic treatment of peritontiis placed in one bag of Continuos ambulatory peritoneal dialysis per 6 hours each day."
+            },
+            {
+              "id": "FG001",
+              "title": "Peritonitis Treatment Placed in APD",
+              "description": "32 patients in This group will receive peritonitis treatment placed in Automated Peritoneal Dialysis. The initial antibiotic scheme will be with ceftazidime (1500mg/day) and vancomycin (20mg/kg every 3 days); adjusting the management according to the result of the culture, completing the antibiotic scheme for 14 to 21 days.\n\nPeritonitis treatment placed in APD: Antibiotic treatment of peritontiis placed in bags of Automated peritoneal dialysis."
+            }
+          ],
+          "periods": [
+            {
+              "title": "Overall Study",
+              "milestones": [
+                {
+                  "type": "STARTED",
+                  "achievements": [
+                    {
+                      "groupId": "FG000",
+                      "numSubjects": "32"
+                    },
+                    {
+                      "groupId": "FG001",
+                      "numSubjects": "32"
+                    }
+                  ]
+                },
+                {
+                  "type": "COMPLETED",
+                  "achievements": [
+                    {
+                      "groupId": "FG000",
+                      "numSubjects": "32"
+                    },
+                    {
+                      "groupId": "FG001",
+                      "numSubjects": "32"
+                    }
+                  ]
+                },
+                {
+                  "type": "NOT COMPLETED",
+                  "achievements": [
+                    {
+                      "groupId": "FG000",
+                      "numSubjects": "0"
+                    },
+                    {
+                      "groupId": "FG001",
+                      "numSubjects": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "baselineCharacteristicsModule": {
+          "groups": [
+            {
+              "id": "BG000",
+              "title": "Peritonitis Treatment With One Exchange in CAPD",
+              "description": "32 patients in this group will receive peritonitis treatment with one exchange on Continuous Ambulatory Peritoneal Dialysis per day. The antibiotic scheme will be with ceftazidime (1500mg/day) and vancomycin (20mg/kg every 3 days) according to current management guidelines; adjusting the management according to the result of the culture, completing the antibiotic scheme for 14 to 21 days.\n\nPeritonitis treatment with one exchange in CAPD: Antibiotic treatment of peritontiis placed in one bag of Continuos ambulatory peritoneal dialysis per 6 hours each day."
+            },
+            {
+              "id": "BG001",
+              "title": "Peritonitis Treatment Placed in APD",
+              "description": "32 patiets in this group will receive peritonitis treatment placed in Automated Peritoneal Dialysis, The antibiotic scheme will be with ceftazidime (1500mg/day) and vancomycin (20mg/kg every 3 days); adjusting the management according to the result of the culture, completing the antibiotic scheme for 14 to 21 days.\n\nPeritonitis treatment placed in APD: Antibiotic treatment of peritontiis placed in bags of Automated peritoneal dialysis."
+            },
+            {
+              "id": "BG002",
+              "title": "Total",
+              "description": "Total of all reporting groups"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "BG000",
+                  "value": "32"
+                },
+                {
+                  "groupId": "BG001",
+                  "value": "32"
+                },
+                {
+                  "groupId": "BG002",
+                  "value": "64"
+                }
+              ]
+            }
+          ],
+          "measures": [
+            {
+              "title": "Age, Categorical",
+              "populationDescription": "Lost to follow-up two patients in the intervention group",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "unitOfMeasure": "Participants",
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "title": "<=18 years",
+                      "measurements": [
+                        {
+                          "groupId": "BG000",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "BG001",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "BG002",
+                          "value": "0"
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Between 18 and 65 years",
+                      "measurements": [
+                        {
+                          "groupId": "BG000",
+                          "value": "27"
+                        },
+                        {
+                          "groupId": "BG001",
+                          "value": "29"
+                        },
+                        {
+                          "groupId": "BG002",
+                          "value": "56"
+                        }
+                      ]
+                    },
+                    {
+                      "title": ">=65 years",
+                      "measurements": [
+                        {
+                          "groupId": "BG000",
+                          "value": "5"
+                        },
+                        {
+                          "groupId": "BG001",
+                          "value": "3"
+                        },
+                        {
+                          "groupId": "BG002",
+                          "value": "8"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Age, Continuous",
+              "paramType": "MEAN",
+              "dispersionType": "STANDARD_DEVIATION",
+              "unitOfMeasure": "years",
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "BG000",
+                          "value": "51.5",
+                          "spread": "16.9"
+                        },
+                        {
+                          "groupId": "BG001",
+                          "value": "47.4",
+                          "spread": "4.6"
+                        },
+                        {
+                          "groupId": "BG002",
+                          "value": "49.42",
+                          "spread": "72.64"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Sex: Female, Male",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "unitOfMeasure": "Participants",
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "title": "Female",
+                      "measurements": [
+                        {
+                          "groupId": "BG000",
+                          "value": "7"
+                        },
+                        {
+                          "groupId": "BG001",
+                          "value": "10"
+                        },
+                        {
+                          "groupId": "BG002",
+                          "value": "17"
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Male",
+                      "measurements": [
+                        {
+                          "groupId": "BG000",
+                          "value": "25"
+                        },
+                        {
+                          "groupId": "BG001",
+                          "value": "22"
+                        },
+                        {
+                          "groupId": "BG002",
+                          "value": "47"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Race/Ethnicity, Customized",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "unitOfMeasure": "Participants",
+              "classes": [
+                {
+                  "title": "spanish race",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "BG000",
+                          "value": "32"
+                        },
+                        {
+                          "groupId": "BG001",
+                          "value": "32"
+                        },
+                        {
+                          "groupId": "BG002",
+                          "value": "64"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Region of Enrollment",
+              "paramType": "NUMBER",
+              "unitOfMeasure": "participants",
+              "classes": [
+                {
+                  "title": "Mexico",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "BG000",
+                          "value": "32"
+                        },
+                        {
+                          "groupId": "BG001",
+                          "value": "32"
+                        },
+                        {
+                          "groupId": "BG002",
+                          "value": "64"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "APD modality",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "unitOfMeasure": "Participants",
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "title": "CCPD, continuous cycling peritoneal dialysi",
+                      "measurements": [
+                        {
+                          "groupId": "BG000",
+                          "value": "30"
+                        },
+                        {
+                          "groupId": "BG001",
+                          "value": "29"
+                        },
+                        {
+                          "groupId": "BG002",
+                          "value": "59"
+                        }
+                      ]
+                    },
+                    {
+                      "title": "INPD, intermittent nocturnal peritoneal dialysis",
+                      "measurements": [
+                        {
+                          "groupId": "BG000",
+                          "value": "2"
+                        },
+                        {
+                          "groupId": "BG001",
+                          "value": "3"
+                        },
+                        {
+                          "groupId": "BG002",
+                          "value": "5"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Body Mass Index",
+              "paramType": "MEAN",
+              "dispersionType": "STANDARD_DEVIATION",
+              "unitOfMeasure": "kg/m^2",
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "BG000",
+                          "value": "27.9",
+                          "spread": "6.0"
+                        },
+                        {
+                          "groupId": "BG001",
+                          "value": "26.6",
+                          "spread": "4.9"
+                        },
+                        {
+                          "groupId": "BG002",
+                          "value": "27.23",
+                          "spread": "5.49"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "APD per day, duration (hours)",
+              "paramType": "MEAN",
+              "dispersionType": "STANDARD_DEVIATION",
+              "unitOfMeasure": "Hours",
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "BG000",
+                          "value": "9.6",
+                          "spread": "0.5"
+                        },
+                        {
+                          "groupId": "BG001",
+                          "value": "9.5",
+                          "spread": "0.6"
+                        },
+                        {
+                          "groupId": "BG002",
+                          "value": "9.55",
+                          "spread": "0.56"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Exchanges per day (number)",
+              "paramType": "MEAN",
+              "dispersionType": "STANDARD_DEVIATION",
+              "unitOfMeasure": "Exchanges per day (number)",
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "BG000",
+                          "value": "5.2",
+                          "spread": "0.9"
+                        },
+                        {
+                          "groupId": "BG001",
+                          "value": "5.2",
+                          "spread": "0.8"
+                        },
+                        {
+                          "groupId": "BG002",
+                          "value": "5.2",
+                          "spread": "0.87"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Tobacco use (yes)",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "unitOfMeasure": "Participants",
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "BG000",
+                          "value": "20"
+                        },
+                        {
+                          "groupId": "BG001",
+                          "value": "18"
+                        },
+                        {
+                          "groupId": "BG002",
+                          "value": "38"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Alcohol consumption (yes)",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "unitOfMeasure": "Participants",
+              "classes": [
+                {
+                  "title": "Alcohol consumption",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "BG000",
+                          "value": "24"
+                        },
+                        {
+                          "groupId": "BG001",
+                          "value": "22"
+                        },
+                        {
+                          "groupId": "BG002",
+                          "value": "46"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "title": "No Alcohol consumption",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "BG000",
+                          "value": "8"
+                        },
+                        {
+                          "groupId": "BG001",
+                          "value": "10"
+                        },
+                        {
+                          "groupId": "BG002",
+                          "value": "18"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Type 2 diabetes mellitus (yes)",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "unitOfMeasure": "Participants",
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "BG000",
+                          "value": "21"
+                        },
+                        {
+                          "groupId": "BG001",
+                          "value": "15"
+                        },
+                        {
+                          "groupId": "BG002",
+                          "value": "36"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Arterial hypertension (yes)",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "unitOfMeasure": "Participants",
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "BG000",
+                          "value": "31"
+                        },
+                        {
+                          "groupId": "BG001",
+                          "value": "31"
+                        },
+                        {
+                          "groupId": "BG002",
+                          "value": "62"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Hypertriglyceridemia (yes",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "unitOfMeasure": "Participants",
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "BG000",
+                          "value": "15"
+                        },
+                        {
+                          "groupId": "BG001",
+                          "value": "19"
+                        },
+                        {
+                          "groupId": "BG002",
+                          "value": "34"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Hypercholesterolemia (yes",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "unitOfMeasure": "Participants",
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "BG000",
+                          "value": "16"
+                        },
+                        {
+                          "groupId": "BG001",
+                          "value": "16"
+                        },
+                        {
+                          "groupId": "BG002",
+                          "value": "32"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Hyperuricemia (yes)",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "unitOfMeasure": "Participants",
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "BG000",
+                          "value": "8"
+                        },
+                        {
+                          "groupId": "BG001",
+                          "value": "9"
+                        },
+                        {
+                          "groupId": "BG002",
+                          "value": "17"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Anemia (yes)",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "unitOfMeasure": "Participants",
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "BG000",
+                          "value": "29"
+                        },
+                        {
+                          "groupId": "BG001",
+                          "value": "29"
+                        },
+                        {
+                          "groupId": "BG002",
+                          "value": "58"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Previous peritonitis episode (yes)",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "unitOfMeasure": "Participants",
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "BG000",
+                          "value": "17"
+                        },
+                        {
+                          "groupId": "BG001",
+                          "value": "20"
+                        },
+                        {
+                          "groupId": "BG002",
+                          "value": "37"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "outcomeMeasuresModule": {
+          "outcomeMeasures": [
+            {
+              "type": "PRIMARY",
+              "title": "Peritonitis Resolved",
+              "description": "We consider the problem resolved when symptoms (nausea, vomiting, abdominal pain, fever, turbid fluid) have disappeared and negative cytology has been obtained (leukocytes \\<100 cells/mm3)",
+              "populationDescription": "non-inferiority and the intent-to-treat",
+              "reportingStatus": "POSTED",
+              "paramType": "NUMBER",
+              "unitOfMeasure": "participants",
+              "timeFrame": "14 to 21 days",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Peritonitis Treatment With ANTIBIOTIC in a Exchange in CAPD + Usual APD",
+                  "description": "Antibiotic treatment (ceftazidime (1500mg/day) and vancomycin (20mg/kg every 3 days) for 14 to 21 day) into an exchange on CAPD per day + usual APD."
+                },
+                {
+                  "id": "OG001",
+                  "title": "Peritonitis Treatment Placed in APD",
+                  "description": "Antibiotic treatment placed in Automated Peritoneal Dialysis bags. (ceftazidime (1500mg/day) and vancomycin (20mg/kg every 3 days) for 14 to 21 days."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "32"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "32"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "26"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "29"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "analyses": [
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG001"
+                  ],
+                  "groupDescription": "Summary statistics were computed, and a significance level (\u03b1) of 5% has been established.",
+                  "nonInferiorityType": "NON_INFERIORITY",
+                  "nonInferiorityComment": "The margin of non inferiority analysis was established at 30%.",
+                  "pValue": "<0.05",
+                  "statisticalMethod": "Chi-squared, Corrected",
+                  "paramType": "Risk Ratio (RR)",
+                  "paramValue": "1.11",
+                  "ciPctValue": "95",
+                  "ciNumSides": "TWO_SIDED",
+                  "ciLowerLimit": "0.91",
+                  "ciUpperLimit": "1.3",
+                  "dispersionType": "STANDARD_DEVIATION",
+                  "dispersionValue": "95"
+                },
+                {
+                  "groupIds": [
+                    "OG001"
+                  ],
+                  "nonInferiorityType": "NON_INFERIORITY",
+                  "nonInferiorityComment": "margin 30%",
+                  "pValue": "<0.05",
+                  "statisticalMethod": "Fisher Exact",
+                  "paramType": "Risk Ratio (RR)",
+                  "paramValue": "1.0",
+                  "ciPctValue": "95",
+                  "ciNumSides": "TWO_SIDED",
+                  "dispersionType": "STANDARD_DEVIATION",
+                  "dispersionValue": "95"
+                }
+              ]
+            },
+            {
+              "type": "SECONDARY",
+              "title": "Death of Patient",
+              "description": "Total number and percentage of patients",
+              "reportingStatus": "POSTED",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "unitOfMeasure": "Participants",
+              "timeFrame": "21 days",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Peritonitis Treatment With One Exchange in CAPD",
+                  "description": "32 patients in This group will receive peritonitis treatment with one exchange on Continuous Ambulatory Peritoneal Dialysis per day. The initial antibiotic scheme will be with ceftazidime (1500mg/day) and vancomycin (20mg/kg every 3 days) according to current management guidelines; adjusting the management according to the result of the culture, completing the antibiotic scheme for 14 to 21 days.\n\nPeritonitis treatment with one exchange in CAPD: Antibiotic treatment of peritontiis placed in one bag of Continuos ambulatory peritoneal dialysis per 6 hours each day."
+                },
+                {
+                  "id": "OG001",
+                  "title": "Peritonitis Treatment Placed in APD",
+                  "description": "32 patients in This group will receive peritonitis treatment placed in Automated Peritoneal Dialysis. The initial antibiotic scheme will be with ceftazidime (1500mg/day) and vancomycin (20mg/kg every 3 days); adjusting the management according to the result of the culture, completing the antibiotic scheme for 14 to 21 days.\n\nPeritonitis treatment placed in APD: Antibiotic treatment of peritontiis placed in bags of Automated peritoneal dialysis."
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "32"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "32"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "2"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "2"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "analyses": [
+                {
+                  "groupIds": [
+                    "OG000",
+                    "OG001"
+                  ],
+                  "nonInferiorityType": "NON_INFERIORITY",
+                  "nonInferiorityComment": "The margin was established at 30%.",
+                  "pValue": "<0.05",
+                  "statisticalMethod": "Fisher Exact",
+                  "paramType": "Risk Ratio (RR)",
+                  "paramValue": "1.0",
+                  "ciPctValue": "1.0",
+                  "ciNumSides": "TWO_SIDED",
+                  "ciLowerLimit": "0.14",
+                  "ciUpperLimit": "6.6",
+                  "dispersionType": "STANDARD_DEVIATION",
+                  "dispersionValue": "95"
+                }
+              ]
+            }
+          ]
+        },
+        "adverseEventsModule": {
+          "frequencyThreshold": "0",
+          "timeFrame": "3 months",
+          "eventGroups": [
+            {
+              "id": "EG000",
+              "title": "Peritonitis Treatment With One Exchange in CAPD",
+              "description": "32 patients in This group will receive peritonitis treatment with one exchange on Continuous Ambulatory Peritoneal Dialysis per day. The initial antibiotic scheme will be with ceftazidime (1500mg/day) and vancomycin (20mg/kg every 3 days) according to current management guidelines; adjusting the management according to the result of the culture, completing the antibiotic scheme for 14 to 21 days.\n\nPeritonitis treatment with one exchange in CAPD: Antibiotic treatment of peritontiis placed in one bag of Continuos ambulatory peritoneal dialysis per 6 hours each day.",
+              "deathsNumAffected": 2,
+              "deathsNumAtRisk": 32,
+              "seriousNumAffected": 0,
+              "seriousNumAtRisk": 32,
+              "otherNumAffected": 0,
+              "otherNumAtRisk": 32
+            },
+            {
+              "id": "EG001",
+              "title": "Peritonitis Treatment Placed in APD",
+              "description": "32 patients in This group will receive peritonitis treatment placed in Automated Peritoneal Dialysis. The initial antibiotic scheme will be with ceftazidime (1500mg/day) and vancomycin (20mg/kg every 3 days); adjusting the management according to the result of the culture, completing the antibiotic scheme for 14 to 21 days.\n\nPeritonitis treatment placed in APD: Antibiotic treatment of peritontiis placed in bags of Automated peritoneal dialysis.",
+              "deathsNumAffected": 2,
+              "deathsNumAtRisk": 32,
+              "seriousNumAffected": 0,
+              "seriousNumAtRisk": 32,
+              "otherNumAffected": 0,
+              "otherNumAtRisk": 32
+            }
+          ]
+        },
+        "moreInfoModule": {
+          "certainAgreement": {
+            "piSponsorEmployee": true,
+            "restrictiveAgreement": false
+          },
+          "pointOfContact": {
+            "title": "Dr. Jesus Venegas-Ram\u00edrez",
+            "organization": "Instituto Mexicano del Seguro Social",
+            "email": "nefrojesusvr@gmail.com, jesus.venegas@imss.gob.mx",
+            "phone": "3143058373"
+          }
+        }
+      },
+      "documentSection": {
+        "largeDocumentModule": {
+          "largeDocs": [
+            {
+              "typeAbbrev": "Prot_SAP",
+              "hasProtocol": true,
+              "hasSap": true,
+              "hasIcf": false,
+              "label": "Study Protocol and Statistical Analysis Plan",
+              "date": "2022-12-01",
+              "uploadDate": "2024-08-14T16:33",
+              "filename": "Prot_SAP_000.pdf",
+              "size": 367723
+            }
+          ]
+        }
+      },
+      "derivedSection": {
+        "miscInfoModule": {
+          "versionHolder": "2026-12-18"
+        },
+        "conditionBrowseModule": {
+          "meshes": [
+            {
+              "id": "D010538",
+              "term": "Peritonitis"
+            }
+          ],
+          "ancestors": [
+            {
+              "id": "D059413",
+              "term": "Intraabdominal Infections"
+            },
+            {
+              "id": "D007239",
+              "term": "Infections"
+            },
+            {
+              "id": "D010532",
+              "term": "Peritoneal Diseases"
+            },
+            {
+              "id": "D004066",
+              "term": "Digestive System Diseases"
+            }
+          ]
+        },
+        "interventionBrowseModule": {
+          "meshes": [
+            {
+              "id": "D010531",
+              "term": "Peritoneal Dialysis, Continuous Ambulatory"
+            }
+          ],
+          "ancestors": [
+            {
+              "id": "D000553",
+              "term": "Ambulatory Care"
+            },
+            {
+              "id": "D005791",
+              "term": "Patient Care"
+            },
+            {
+              "id": "D013812",
+              "term": "Therapeutics"
+            },
+            {
+              "id": "D010530",
+              "term": "Peritoneal Dialysis"
+            },
+            {
+              "id": "D006435",
+              "term": "Renal Dialysis"
+            },
+            {
+              "id": "D017582",
+              "term": "Renal Replacement Therapy"
+            },
+            {
+              "id": "D016060",
+              "term": "Sorption Detoxification"
+            },
+            {
+              "id": "D006296",
+              "term": "Health Services"
+            },
+            {
+              "id": "D005159",
+              "term": "Health Care Facilities Workforce and Services"
+            }
+          ]
+        }
+      },
+      "hasResults": true
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03675854",
+          "orgStudyIdInfo": {
+            "id": "CREC-2018.245-T"
+          },
+          "organization": {
+            "fullName": "Chinese University of Hong Kong",
+            "class": "OTHER"
+          },
+          "briefTitle": "Defining the Optimal Duration of Treatment for \"Low-Risk\" Peritoneal Dialysis-Related Peritonitis",
+          "officialTitle": "Defining the Optimal Duration of Treatment for \"Low-Risk\" Peritoneal Dialysis-Related Peritonitis"
+        },
+        "statusModule": {
+          "statusVerifiedDate": "2019-11",
+          "overallStatus": "WITHDRAWN",
+          "whyStopped": "New data from another study show that a positive result is unlikely.",
+          "expandedAccessInfo": {
+            "hasExpandedAccess": false
+          },
+          "startDateStruct": {
+            "date": "2019-01-01",
+            "type": "ACTUAL"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2019-09-30",
+            "type": "ACTUAL"
+          },
+          "completionDateStruct": {
+            "date": "2019-09-30",
+            "type": "ACTUAL"
+          },
+          "studyFirstSubmitDate": "2018-09-17",
+          "studyFirstSubmitQcDate": "2018-09-17",
+          "studyFirstPostDateStruct": {
+            "date": "2018-09-18",
+            "type": "ACTUAL"
+          },
+          "lastUpdateSubmitDate": "2019-11-11",
+          "lastUpdatePostDateStruct": {
+            "date": "2019-11-13",
+            "type": "ACTUAL"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "responsibleParty": {
+            "type": "PRINCIPAL_INVESTIGATOR",
+            "investigatorFullName": "Cheuk-Chun SZETO",
+            "investigatorTitle": "Professor, Department of Medicine & Therapeutics",
+            "investigatorAffiliation": "Chinese University of Hong Kong"
+          },
+          "leadSponsor": {
+            "name": "Chinese University of Hong Kong",
+            "class": "OTHER"
+          }
+        },
+        "oversightModule": {
+          "oversightHasDmc": false,
+          "isFdaRegulatedDrug": false,
+          "isFdaRegulatedDevice": false
+        },
+        "descriptionModule": {
+          "briefSummary": "Background According to the International Society for Peritoneal Dialysis (ISPD) recommendations, \"low-risk\" peritoneal dialysis (PD)- related peritonitis caused by coagulase-negative staphylococcal species, Streptococcal species, or negative bacterial culture should receive antibiotics for 2 weeks. However, relapsing, recurrent, or repeated episodes are common.\n\nObjectives To compare the incidence of relapsing, recurrent, and repeat peritonitis with a 3-week course, as compared to the conventional 2-week course, antibiotic for PD-related peritonitis. Hypothesis Treatment of low-risk PD-related peritonitis for 3 weeks reduces the incidence of relapsing, recurrent, and repeat peritonitis. Design and subjects Randomized control trial of 310 episodes of \"low-risk\" PD-related peritonitis.\n\nStudy instruments and interventions Patients will be randomized to receive treatment of the effective antibiotic according to the ISPD recommendations for 2 weeks (Conventional Group) or 3 weeks (Extended Group). All patients will be followed for 6 months after completion of treatment. Main outcome measures Complete cure of the peritonitis episode, defined as survival for 6 months without relapsing, recurrent, or repeat peritonitis episodes. Data analysis Data will be analyzed by both intention-to-treat and per protocol approach. The incidences of complete cure, relapsing, recurrent, and repeated peritonitis episodes will be compared. Expected results Based on our pilot study, we expect to find a significantly lower rate of relapsing, recurrent, and repeated peritonitis episodes in the Extended Group. By proving that \"low-risk\" peritonitis episodes require 3-week course of antibiotic therapy, our result will change the current recommendation and make treatment for 3 weeks course the standard of care.",
+          "detailedDescription": "Background According to the International Society for Peritoneal Dialysis (ISPD) recommendations, \"low-risk\" peritoneal dialysis (PD)- related peritonitis caused by coagulase-negative staphylococcal species, Streptococcal species, or negative bacterial culture should receive antibiotics for 2 weeks. However, relapsing, recurrent, or repeated episodes are common.\n\nObjectives To compare the incidence of relapsing, recurrent, and repeat peritonitis with a 3-week course, as compared to the conventional 2-week course, antibiotic for PD-related peritonitis. Hypothesis Treatment of low-risk PD-related peritonitis for 3 weeks reduces the incidence of relapsing, recurrent, and repeat peritonitis. Design and subjects Randomized control trial of 310 episodes of \"low-risk\" PD-related peritonitis.\n\nStudy instruments and interventions Patients will be randomized to receive treatment of the effective antibiotic according to the ISPD recommendations for 2 weeks (Conventional Group) or 3 weeks (Extended Group). All patients will be followed for 6 months after completion of treatment. Main outcome measures Complete cure of the peritonitis episode, defined as survival for 6 months without relapsing, recurrent, or repeat peritonitis episodes. Data analysis Data will be analyzed by both intention-to-treat and per protocol approach. The incidences of complete cure, relapsing, recurrent, and repeated peritonitis episodes will be compared. Expected results Based on our pilot study, we expect to find a significantly lower rate of relapsing, recurrent, and repeated peritonitis episodes in the Extended Group. By proving that \"low-risk\" peritonitis episodes require 3-week course of antibiotic therapy, our result will change the current recommendation and make treatment for 3 weeks course the standard of care."
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Peritoneal Dialysis-associated Peritonitis"
+          ],
+          "keywords": [
+            "end stage renal disease",
+            "infection",
+            "antibiotic"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 0,
+            "type": "ACTUAL"
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Extended Group",
+              "type": "EXPERIMENTAL",
+              "description": "3 weeks of antibiotics",
+              "interventionNames": [
+                "Drug: Cefazolin"
+              ]
+            },
+            {
+              "label": "Conventional Group",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "2 weeks of antibiotics",
+              "interventionNames": [
+                "Drug: Cefazolin"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Cefazolin",
+              "description": "3 weeks",
+              "armGroupLabels": [
+                "Conventional Group",
+                "Extended Group"
+              ]
+            }
+          ]
+        },
+        "outcomesModule": {
+          "primaryOutcomes": [
+            {
+              "measure": "complete cure",
+              "description": "survival without relapsing, recurrent, or repeat peritonitis episodes",
+              "timeFrame": "6 months"
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* peritonitis episodes caused by CNSS, Streptococcal species, or negative bacterial culture\n\nExclusion Criteria:\n\n* relapsing peritonitis episodes\n* episodes that do not show a clinical response after 5 days of antibiotic therapy\n* patients who have difficulty in adhering to the antibiotic therapy",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "contactsLocationsModule": {
+          "locations": [
+            {
+              "facility": "Department of Medicine & Therapeutics, Prince of Wales Hospital",
+              "city": "Shatin",
+              "country": "Hong Kong",
+              "geoPoint": {
+                "lat": 22.38333,
+                "lon": 114.18333
+              }
+            }
+          ]
+        },
+        "ipdSharingStatementModule": {
+          "ipdSharing": "NO"
+        }
+      },
+      "derivedSection": {
+        "miscInfoModule": {
+          "versionHolder": "2026-12-18"
+        },
+        "conditionBrowseModule": {
+          "meshes": [
+            {
+              "id": "D007676",
+              "term": "Kidney Failure, Chronic"
+            },
+            {
+              "id": "D007239",
+              "term": "Infections"
+            }
+          ],
+          "ancestors": [
+            {
+              "id": "D051436",
+              "term": "Renal Insufficiency, Chronic"
+            },
+            {
+              "id": "D051437",
+              "term": "Renal Insufficiency"
+            },
+            {
+              "id": "D007674",
+              "term": "Kidney Diseases"
+            },
+            {
+              "id": "D014570",
+              "term": "Urologic Diseases"
+            },
+            {
+              "id": "D052776",
+              "term": "Female Urogenital Diseases"
+            },
+            {
+              "id": "D005261",
+              "term": "Female Urogenital Diseases and Pregnancy Complications"
+            },
+            {
+              "id": "D000091642",
+              "term": "Urogenital Diseases"
+            },
+            {
+              "id": "D052801",
+              "term": "Male Urogenital Diseases"
+            },
+            {
+              "id": "D002908",
+              "term": "Chronic Disease"
+            },
+            {
+              "id": "D020969",
+              "term": "Disease Attributes"
+            },
+            {
+              "id": "D010335",
+              "term": "Pathologic Processes"
+            },
+            {
+              "id": "D013568",
+              "term": "Pathological Conditions, Signs and Symptoms"
+            }
+          ]
+        },
+        "interventionBrowseModule": {
+          "meshes": [
+            {
+              "id": "D002437",
+              "term": "Cefazolin"
+            }
+          ],
+          "ancestors": [
+            {
+              "id": "D002511",
+              "term": "Cephalosporins"
+            },
+            {
+              "id": "D047090",
+              "term": "beta-Lactams"
+            },
+            {
+              "id": "D007769",
+              "term": "Lactams"
+            },
+            {
+              "id": "D000577",
+              "term": "Amides"
+            },
+            {
+              "id": "D009930",
+              "term": "Organic Chemicals"
+            },
+            {
+              "id": "D013843",
+              "term": "Thiazines"
+            },
+            {
+              "id": "D013457",
+              "term": "Sulfur Compounds"
+            },
+            {
+              "id": "D006574",
+              "term": "Heterocyclic Compounds, 2-Ring"
+            },
+            {
+              "id": "D000072471",
+              "term": "Heterocyclic Compounds, Fused-Ring"
+            },
+            {
+              "id": "D006571",
+              "term": "Heterocyclic Compounds"
+            }
+          ]
+        }
+      },
+      "hasResults": false
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT03046511",
+          "orgStudyIdInfo": {
+            "id": "CMC-16-0067-CTIL"
+          },
+          "organization": {
+            "fullName": "Carmel Medical Center",
+            "class": "OTHER"
+          },
+          "briefTitle": "Peritonitis Prevention After Insertion of Peritoneal Dialysis Catheter.",
+          "officialTitle": "Comparison Between Post - Surgical Intraperitoneal Antibiotics Administration Vs. Intravenous Pre- Surgical Administration for the Prevention of Peritonitis After Insertion of Peritoneal Dialysis Catheter in Peritoneal Dialysis Patients"
+        },
+        "statusModule": {
+          "statusVerifiedDate": "2023-02",
+          "overallStatus": "UNKNOWN",
+          "lastKnownStatus": "RECRUITING",
+          "expandedAccessInfo": {
+            "hasExpandedAccess": false
+          },
+          "startDateStruct": {
+            "date": "2017-03-08",
+            "type": "ACTUAL"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2023-12-31",
+            "type": "ESTIMATED"
+          },
+          "completionDateStruct": {
+            "date": "2023-12-31",
+            "type": "ESTIMATED"
+          },
+          "studyFirstSubmitDate": "2017-02-05",
+          "studyFirstSubmitQcDate": "2017-02-05",
+          "studyFirstPostDateStruct": {
+            "date": "2017-02-08",
+            "type": "ESTIMATED"
+          },
+          "lastUpdateSubmitDate": "2023-02-08",
+          "lastUpdatePostDateStruct": {
+            "date": "2023-02-13",
+            "type": "ACTUAL"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "responsibleParty": {
+            "type": "PRINCIPAL_INVESTIGATOR",
+            "investigatorFullName": "Victor Frajewicki, MD",
+            "investigatorTitle": "Head, Department of Nephrology and Hypertension",
+            "investigatorAffiliation": "Carmel Medical Center"
+          },
+          "leadSponsor": {
+            "name": "Carmel Medical Center",
+            "class": "OTHER"
+          }
+        },
+        "oversightModule": {
+          "oversightHasDmc": true,
+          "isFdaRegulatedDrug": false,
+          "isFdaRegulatedDevice": false
+        },
+        "descriptionModule": {
+          "briefSummary": "An intraperitoneal implanted catheter is always necessary to perform Peritoneal Dialysis. Catheter insertion has been associated with infectious complication such as Exit Site Infection (ESI), Tunnel Infection and Peritonitis. The last one may lead to loss of the technique because the need of catheter removal. Most of international guidelines recommends the use of prophylactic antibiotics. Different protocols has been used, mostly intravenous single injection before the procedure. For the last 25 years our unit gives a single intraperitoneal dose of Cefazolin immediately after the catheter insertion. The aim of this study is compare the effect of a pre- operative IV dose os Cefazolin with a post- procedure intraperitoneal single dose administration of the same drug."
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Peritoneal Dialysis-associated Peritonitis",
+            "Peritoneal Dialysis Catheter Infection",
+            "Peritoneal Dialysis Complication"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "PREVENTION",
+            "maskingInfo": {
+              "masking": "SINGLE",
+              "whoMasked": [
+                "PARTICIPANT"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 200,
+            "type": "ESTIMATED"
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Intraperitoneal",
+              "type": "EXPERIMENTAL",
+              "description": "One single dose of intraperitoneal Cefazolin 1000 mg via the recently inserted peritoneal catheter",
+              "interventionNames": [
+                "Drug: Cefazolin"
+              ]
+            },
+            {
+              "label": "Intravenous",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "One single dose of intravenous Cefazolin 1000 mg one hour before catheter insertion",
+              "interventionNames": [
+                "Drug: Cefazolin"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Cefazolin",
+              "description": "A post- procedure administration of Cefazolin will be compared with a pre-operative intravenous dose",
+              "armGroupLabels": [
+                "Intraperitoneal",
+                "Intravenous"
+              ]
+            }
+          ]
+        },
+        "outcomesModule": {
+          "primaryOutcomes": [
+            {
+              "measure": "Peritonitis",
+              "description": "Peritonitis asscociated catheter defined by cloudy effluent, high leukocyte count with neutrofilia",
+              "timeFrame": "14 days"
+            }
+          ],
+          "secondaryOutcomes": [
+            {
+              "measure": "Exit site infection",
+              "description": "Infection defined by purulent discharge or local redness",
+              "timeFrame": "14 days"
+            },
+            {
+              "measure": "Tunnel infection",
+              "description": "Inflammation in the subcutaneous tract of the peritoneal catheter",
+              "timeFrame": "14 days"
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\nSubjects suffering from Chronic Kidney Disease, candidates to a intra- peritoneal catheter insertion\n\nExclusion Criteria:\n\nPregnancy; Active antibiotic treatment before the procedure; Known allergy to Cefazolin",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "maximumAge": "100 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "contactsLocationsModule": {
+          "centralContacts": [
+            {
+              "name": "Victor Frajewicki, MD",
+              "role": "CONTACT",
+              "phone": "972-4-8250491",
+              "email": "vfraje@clalit.org.il"
+            }
+          ],
+          "overallOfficials": [
+            {
+              "name": "Victor Frajewicki, MD",
+              "affiliation": "Carmel Medical Center",
+              "role": "PRINCIPAL_INVESTIGATOR"
+            }
+          ],
+          "locations": [
+            {
+              "facility": "Carmel Medical Center",
+              "status": "RECRUITING",
+              "city": "Haifa",
+              "zip": "34362",
+              "country": "Israel",
+              "contacts": [
+                {
+                  "name": "Victor Frajewicki, MD",
+                  "role": "CONTACT",
+                  "phone": "+97248250491",
+                  "email": "vfraje@clalit.org.il"
+                },
+                {
+                  "name": "Tatiana Tanasiychuk, MD",
+                  "role": "CONTACT",
+                  "phone": "+97248250954",
+                  "email": "TatianaTa1@clalit.org.il"
+                }
+              ],
+              "geoPoint": {
+                "lat": 32.81303,
+                "lon": 34.99928
+              }
+            }
+          ]
+        },
+        "ipdSharingStatementModule": {
+          "ipdSharing": "NO"
+        }
+      },
+      "derivedSection": {
+        "miscInfoModule": {
+          "versionHolder": "2026-12-18"
+        },
+        "interventionBrowseModule": {
+          "meshes": [
+            {
+              "id": "D002437",
+              "term": "Cefazolin"
+            }
+          ],
+          "ancestors": [
+            {
+              "id": "D002511",
+              "term": "Cephalosporins"
+            },
+            {
+              "id": "D047090",
+              "term": "beta-Lactams"
+            },
+            {
+              "id": "D007769",
+              "term": "Lactams"
+            },
+            {
+              "id": "D000577",
+              "term": "Amides"
+            },
+            {
+              "id": "D009930",
+              "term": "Organic Chemicals"
+            },
+            {
+              "id": "D013843",
+              "term": "Thiazines"
+            },
+            {
+              "id": "D013457",
+              "term": "Sulfur Compounds"
+            },
+            {
+              "id": "D006574",
+              "term": "Heterocyclic Compounds, 2-Ring"
+            },
+            {
+              "id": "D000072471",
+              "term": "Heterocyclic Compounds, Fused-Ring"
+            },
+            {
+              "id": "D006571",
+              "term": "Heterocyclic Compounds"
+            }
+          ]
+        }
+      },
+      "hasResults": false
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02787057",
+          "orgStudyIdInfo": {
+            "id": "empirical schemes"
+          },
+          "organization": {
+            "fullName": "Peking University First Hospital",
+            "class": "OTHER"
+          },
+          "briefTitle": "Vancomycin Plus Moxifloxacin Versus Vancomycin Plus Ceftazidime for the Treatment of Peritoneal Dialysis (PD)-Related Peritonitis",
+          "officialTitle": "Intraperitoneal (IP) Vancomycin Plus Oral Moxifloxacin Versus IP Vancomycin Plus IP Ceftazidime for the Treatment of Peritoneal Dialysis-related Peritonitis: a Pilot Randomized Controlled Study",
+          "acronym": "PD"
+        },
+        "statusModule": {
+          "statusVerifiedDate": "2020-03",
+          "overallStatus": "COMPLETED",
+          "expandedAccessInfo": {
+            "hasExpandedAccess": false
+          },
+          "startDateStruct": {
+            "date": "2012-11"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2016-04",
+            "type": "ACTUAL"
+          },
+          "completionDateStruct": {
+            "date": "2016-04",
+            "type": "ACTUAL"
+          },
+          "studyFirstSubmitDate": "2016-05-23",
+          "studyFirstSubmitQcDate": "2016-05-25",
+          "studyFirstPostDateStruct": {
+            "date": "2016-06-01",
+            "type": "ESTIMATED"
+          },
+          "resultsFirstSubmitDate": "2020-03-11",
+          "resultsFirstSubmitQcDate": "2020-03-11",
+          "resultsFirstPostDateStruct": {
+            "date": "2020-03-26",
+            "type": "ACTUAL"
+          },
+          "lastUpdateSubmitDate": "2020-03-11",
+          "lastUpdatePostDateStruct": {
+            "date": "2020-03-26",
+            "type": "ACTUAL"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "responsibleParty": {
+            "type": "PRINCIPAL_INVESTIGATOR",
+            "investigatorFullName": "Dong Jie",
+            "investigatorTitle": "Professor",
+            "investigatorAffiliation": "Peking University First Hospital"
+          },
+          "leadSponsor": {
+            "name": "Peking University First Hospital",
+            "class": "OTHER"
+          }
+        },
+        "oversightModule": {
+          "oversightHasDmc": false
+        },
+        "descriptionModule": {
+          "briefSummary": "Intra-peritoneal administration of antibiotics covering both gram-positive and gram-negative organisms was recommended as first-line regimen for the management of peritoneal dialysis related peritonitis. Oral administration of quinolones can also achieve effective serum concentrations, and is more convenient and economical. We conducted a pilot randomized controlled study to compare the effects on peritonitis cure and relapsing rates between oral moxifloxacin plus IP vancomycin and conventional IP vancomycin plus ceftazidime.",
+          "detailedDescription": "To compare the effects on peritonitis cure and relapsing rates between oral moxifloxacin plus IP vancomycin and conventional IP vancomycin plus ceftazidime, eligible PD patients were randomly assigned to study group (IP vancomycin 1g every 5 days combined with oral moxifloxacin 400mg QD) and control group (IP vancomycin 1g every 5 days combined with IP ceftazidime 1g QD). Patients were followed for 3 months after the completion of the treatment period. Primary endpoint is complete cure, secondary endpoint are primary response and primary or secondary treatment failure."
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Peritoneal Dialysis Associated Peritonitis"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "SINGLE",
+              "whoMasked": [
+                "OUTCOMES_ASSESSOR"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 80,
+            "type": "ACTUAL"
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Control group",
+              "type": "EXPERIMENTAL",
+              "description": "IP vancomycin 1g every 5 days combined with IP ceftazidime 1g QD. The duration of treatment was based on internatinal society of peritoneal dialysis (ISPD) guideline recommendations.",
+              "interventionNames": [
+                "Drug: vancomycin",
+                "Drug: ceftazidime"
+              ]
+            },
+            {
+              "label": "study group",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "IP vancomycin 1g every 5 days combined with oral moxifloxacin 400mg QD. The duration of treatment was based on ISPD guideline recommendations.",
+              "interventionNames": [
+                "Drug: vancomycin",
+                "Drug: moxifloxacin"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "vancomycin",
+              "description": "IP vancomycin 1g every 5 days",
+              "armGroupLabels": [
+                "Control group",
+                "study group"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "moxifloxacin",
+              "description": "oral moxifloxacin 400mg QD",
+              "armGroupLabels": [
+                "study group"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "ceftazidime",
+              "description": "IP ceftazidime 1g QD",
+              "armGroupLabels": [
+                "Control group"
+              ]
+            }
+          ]
+        },
+        "outcomesModule": {
+          "primaryOutcomes": [
+            {
+              "measure": "Complete Cure Rate",
+              "description": "complete cure was defined as complete resolution of peritonitis (normalization of body temperature, resolution of abdominal pain, clearing of dialysate, and PD effluent neutrophil count less than 100 cells/mL and proportion of polynuclear cell less than 50%) by using antibiotics alone without relapse within 4 weeks of completion of therapy",
+              "timeFrame": "within 4 weeks of completion of therapy"
+            }
+          ],
+          "secondaryOutcomes": [
+            {
+              "measure": "Primary Response Rate",
+              "description": "Primary response was defined as resolution of peritonitis (normalization of body temperature, resolution of abdominal pain, clearing of dialysate, and PD effluent neutrophil count less than 100 cells/mL and proportion of polynuclear cell less than 50%) on day 10 by using antibiotics alone",
+              "timeFrame": "on day 10 by using antibiotics alone"
+            },
+            {
+              "measure": "Primary Treatment Failure Rate",
+              "description": "Primary treatment failure was defined as the presence of fever, abdominal pain, and turbid peritoneal dialysate, and if the total peritoneal WBC counts is \\>50% of the pretreatment values after 3 days of treatment by the assigned antibiotics",
+              "timeFrame": "after 3 days of treatment by the assigned antibiotics"
+            },
+            {
+              "measure": "Secondary Treatment Failure Rate",
+              "description": "Secondary treatment failure was defined as treatment failure despite adjustment of antibiotics or changing to second line antibiotics for 3 to 5 days in patients with primary treatment failure",
+              "timeFrame": "after 6 to 8 days of treatment"
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* incident or prevalent peritoneal dialysis patients\n* diagnosis of acute peritonitis according to ISPD guideline\n* age \\>18 years\n\nExclusion Criteria:\n\n* receiving antibiotic treatment for other reasons when peritonitis occurred\n* contraindication to cephalosporin, vancomycin, or fluoroquinolones\n* concomitant exit-site or tunnel infection\n* requirement for immediate transfer to hemodialysis due to sepsis, gastrointestinal perforation or visceral inflammation, severe bowel obstruction, or ultrafiltration failure at the initiation of peritonitis\n* inability to tolerate oral administration due to severe gastrointestinal complication or other reasons\n* history of psychological illness or condition which interfered with ability to understand or comply with the requirements of the study\n* pregnant or breast-feeding",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "ipdSharingStatementModule": {
+          "ipdSharing": "NO"
+        }
+      },
+      "resultsSection": {
+        "participantFlowModule": {
+          "groups": [
+            {
+              "id": "FG000",
+              "title": "Control Group",
+              "description": "IP vancomycin 1g every 5 days combined with IP ceftazidime 1g QD. The duration of treatment was based on internatinal society of peritoneal dialysis (ISPD) guideline recommendations.\n\nvancomycin: IP vancomycin 1g every 5 days\n\nceftazidime: IP ceftazidime 1g QD"
+            },
+            {
+              "id": "FG001",
+              "title": "Study Group",
+              "description": "IP vancomycin 1g every 5 days combined with oral moxifloxacin 400mg QD. The duration of treatment was based on ISPD guideline recommendations.\n\nvancomycin: IP vancomycin 1g every 5 days\n\nmoxifloxacin: oral moxifloxacin 400mg QD"
+            }
+          ],
+          "periods": [
+            {
+              "title": "Overall Study",
+              "milestones": [
+                {
+                  "type": "STARTED",
+                  "achievements": [
+                    {
+                      "groupId": "FG000",
+                      "numSubjects": "40"
+                    },
+                    {
+                      "groupId": "FG001",
+                      "numSubjects": "40"
+                    }
+                  ]
+                },
+                {
+                  "type": "COMPLETED",
+                  "achievements": [
+                    {
+                      "groupId": "FG000",
+                      "numSubjects": "40"
+                    },
+                    {
+                      "groupId": "FG001",
+                      "numSubjects": "40"
+                    }
+                  ]
+                },
+                {
+                  "type": "NOT COMPLETED",
+                  "achievements": [
+                    {
+                      "groupId": "FG000",
+                      "numSubjects": "0"
+                    },
+                    {
+                      "groupId": "FG001",
+                      "numSubjects": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "baselineCharacteristicsModule": {
+          "groups": [
+            {
+              "id": "BG000",
+              "title": "Control Group",
+              "description": "IP vancomycin 1g every 5 days combined with IP ceftazidime 1g QD. The duration of treatment was based on internatinal society of peritoneal dialysis (ISPD) guideline recommendations.\n\nvancomycin: IP vancomycin 1g every 5 days\n\nceftazidime: IP ceftazidime 1g QD"
+            },
+            {
+              "id": "BG001",
+              "title": "Study Group",
+              "description": "IP vancomycin 1g every 5 days combined with oral moxifloxacin 400mg QD. The duration of treatment was based on ISPD guideline recommendations.\n\nvancomycin: IP vancomycin 1g every 5 days\n\nmoxifloxacin: oral moxifloxacin 400mg QD"
+            },
+            {
+              "id": "BG002",
+              "title": "Total",
+              "description": "Total of all reporting groups"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "BG000",
+                  "value": "40"
+                },
+                {
+                  "groupId": "BG001",
+                  "value": "40"
+                },
+                {
+                  "groupId": "BG002",
+                  "value": "80"
+                }
+              ]
+            }
+          ],
+          "measures": [
+            {
+              "title": "Age, Categorical",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "unitOfMeasure": "Participants",
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "title": "<=18 years",
+                      "measurements": [
+                        {
+                          "groupId": "BG000",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "BG001",
+                          "value": "0"
+                        },
+                        {
+                          "groupId": "BG002",
+                          "value": "0"
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Between 18 and 65 years",
+                      "measurements": [
+                        {
+                          "groupId": "BG000",
+                          "value": "27"
+                        },
+                        {
+                          "groupId": "BG001",
+                          "value": "28"
+                        },
+                        {
+                          "groupId": "BG002",
+                          "value": "55"
+                        }
+                      ]
+                    },
+                    {
+                      "title": ">=65 years",
+                      "measurements": [
+                        {
+                          "groupId": "BG000",
+                          "value": "13"
+                        },
+                        {
+                          "groupId": "BG001",
+                          "value": "12"
+                        },
+                        {
+                          "groupId": "BG002",
+                          "value": "25"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Age, Continuous",
+              "paramType": "MEAN",
+              "dispersionType": "STANDARD_DEVIATION",
+              "unitOfMeasure": "years",
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "BG000",
+                          "value": "58.0",
+                          "spread": "15.7"
+                        },
+                        {
+                          "groupId": "BG001",
+                          "value": "57.2",
+                          "spread": "13.0"
+                        },
+                        {
+                          "groupId": "BG002",
+                          "value": "57.6",
+                          "spread": "14.4"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Sex: Female, Male",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "unitOfMeasure": "Participants",
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "title": "Female",
+                      "measurements": [
+                        {
+                          "groupId": "BG000",
+                          "value": "16"
+                        },
+                        {
+                          "groupId": "BG001",
+                          "value": "15"
+                        },
+                        {
+                          "groupId": "BG002",
+                          "value": "31"
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Male",
+                      "measurements": [
+                        {
+                          "groupId": "BG000",
+                          "value": "24"
+                        },
+                        {
+                          "groupId": "BG001",
+                          "value": "25"
+                        },
+                        {
+                          "groupId": "BG002",
+                          "value": "49"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Region of Enrollment",
+              "paramType": "NUMBER",
+              "unitOfMeasure": "participants",
+              "classes": [
+                {
+                  "title": "China",
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "BG000",
+                          "value": "40"
+                        },
+                        {
+                          "groupId": "BG001",
+                          "value": "40"
+                        },
+                        {
+                          "groupId": "BG002",
+                          "value": "80"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "outcomeMeasuresModule": {
+          "outcomeMeasures": [
+            {
+              "type": "PRIMARY",
+              "title": "Complete Cure Rate",
+              "description": "complete cure was defined as complete resolution of peritonitis (normalization of body temperature, resolution of abdominal pain, clearing of dialysate, and PD effluent neutrophil count less than 100 cells/mL and proportion of polynuclear cell less than 50%) by using antibiotics alone without relapse within 4 weeks of completion of therapy",
+              "reportingStatus": "POSTED",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "unitOfMeasure": "Participants",
+              "timeFrame": "within 4 weeks of completion of therapy",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Control Group",
+                  "description": "IP vancomycin 1g every 5 days combined with IP ceftazidime 1g QD. The duration of treatment was based on internatinal society of peritoneal dialysis (ISPD) guideline recommendations.\n\nvancomycin: IP vancomycin 1g every 5 days\n\nceftazidime: IP ceftazidime 1g QD"
+                },
+                {
+                  "id": "OG001",
+                  "title": "Study Group",
+                  "description": "IP vancomycin 1g every 5 days combined with oral moxifloxacin 400mg QD. The duration of treatment was based on ISPD guideline recommendations.\n\nvancomycin: IP vancomycin 1g every 5 days\n\nmoxifloxacin: oral moxifloxacin 400mg QD"
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "40"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "40"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "32"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "31"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "SECONDARY",
+              "title": "Primary Response Rate",
+              "description": "Primary response was defined as resolution of peritonitis (normalization of body temperature, resolution of abdominal pain, clearing of dialysate, and PD effluent neutrophil count less than 100 cells/mL and proportion of polynuclear cell less than 50%) on day 10 by using antibiotics alone",
+              "reportingStatus": "POSTED",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "unitOfMeasure": "Participants",
+              "timeFrame": "on day 10 by using antibiotics alone",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Control Group",
+                  "description": "IP vancomycin 1g every 5 days combined with IP ceftazidime 1g QD. The duration of treatment was based on internatinal society of peritoneal dialysis (ISPD) guideline recommendations.\n\nvancomycin: IP vancomycin 1g every 5 days\n\nceftazidime: IP ceftazidime 1g QD"
+                },
+                {
+                  "id": "OG001",
+                  "title": "Study Group",
+                  "description": "IP vancomycin 1g every 5 days combined with oral moxifloxacin 400mg QD. The duration of treatment was based on ISPD guideline recommendations.\n\nvancomycin: IP vancomycin 1g every 5 days\n\nmoxifloxacin: oral moxifloxacin 400mg QD"
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "40"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "40"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "32"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "27"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "SECONDARY",
+              "title": "Primary Treatment Failure Rate",
+              "description": "Primary treatment failure was defined as the presence of fever, abdominal pain, and turbid peritoneal dialysate, and if the total peritoneal WBC counts is \\>50% of the pretreatment values after 3 days of treatment by the assigned antibiotics",
+              "reportingStatus": "POSTED",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "unitOfMeasure": "Participants",
+              "timeFrame": "after 3 days of treatment by the assigned antibiotics",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Control Group",
+                  "description": "IP vancomycin 1g every 5 days combined with IP ceftazidime 1g QD. The duration of treatment was based on internatinal society of peritoneal dialysis (ISPD) guideline recommendations.\n\nvancomycin: IP vancomycin 1g every 5 days\n\nceftazidime: IP ceftazidime 1g QD"
+                },
+                {
+                  "id": "OG001",
+                  "title": "Study Group",
+                  "description": "IP vancomycin 1g every 5 days combined with oral moxifloxacin 400mg QD. The duration of treatment was based on ISPD guideline recommendations.\n\nvancomycin: IP vancomycin 1g every 5 days\n\nmoxifloxacin: oral moxifloxacin 400mg QD"
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "40"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "40"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "8"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "13"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "SECONDARY",
+              "title": "Secondary Treatment Failure Rate",
+              "description": "Secondary treatment failure was defined as treatment failure despite adjustment of antibiotics or changing to second line antibiotics for 3 to 5 days in patients with primary treatment failure",
+              "reportingStatus": "POSTED",
+              "paramType": "COUNT_OF_PARTICIPANTS",
+              "unitOfMeasure": "Participants",
+              "timeFrame": "after 6 to 8 days of treatment",
+              "groups": [
+                {
+                  "id": "OG000",
+                  "title": "Control Group",
+                  "description": "IP vancomycin 1g every 5 days combined with IP ceftazidime 1g QD. The duration of treatment was based on internatinal society of peritoneal dialysis (ISPD) guideline recommendations.\n\nvancomycin: IP vancomycin 1g every 5 days\n\nceftazidime: IP ceftazidime 1g QD"
+                },
+                {
+                  "id": "OG001",
+                  "title": "Study Group",
+                  "description": "IP vancomycin 1g every 5 days combined with oral moxifloxacin 400mg QD. The duration of treatment was based on ISPD guideline recommendations.\n\nvancomycin: IP vancomycin 1g every 5 days\n\nmoxifloxacin: oral moxifloxacin 400mg QD"
+                }
+              ],
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "40"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "40"
+                    }
+                  ]
+                }
+              ],
+              "classes": [
+                {
+                  "categories": [
+                    {
+                      "measurements": [
+                        {
+                          "groupId": "OG000",
+                          "value": "5"
+                        },
+                        {
+                          "groupId": "OG001",
+                          "value": "4"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "adverseEventsModule": {
+          "frequencyThreshold": "2.5",
+          "eventGroups": [
+            {
+              "id": "EG000",
+              "title": "Control Group",
+              "description": "IP vancomycin 1g every 5 days combined with IP ceftazidime 1g QD. The duration of treatment was based on internatinal society of peritoneal dialysis (ISPD) guideline recommendations.\n\nvancomycin: IP vancomycin 1g every 5 days\n\nceftazidime: IP ceftazidime 1g QD",
+              "seriousNumAffected": 0,
+              "seriousNumAtRisk": 40,
+              "otherNumAffected": 1,
+              "otherNumAtRisk": 40
+            },
+            {
+              "id": "EG001",
+              "title": "Study Group",
+              "description": "IP vancomycin 1g every 5 days combined with oral moxifloxacin 400mg QD. The duration of treatment was based on ISPD guideline recommendations.\n\nvancomycin: IP vancomycin 1g every 5 days\n\nmoxifloxacin: oral moxifloxacin 400mg QD",
+              "seriousNumAffected": 0,
+              "seriousNumAtRisk": 40,
+              "otherNumAffected": 1,
+              "otherNumAtRisk": 40
+            }
+          ],
+          "otherEvents": [
+            {
+              "term": "nausea",
+              "organSystem": "Gastrointestinal disorders",
+              "assessmentType": "SYSTEMATIC_ASSESSMENT",
+              "stats": [
+                {
+                  "groupId": "EG000",
+                  "numEvents": 0,
+                  "numAffected": 0,
+                  "numAtRisk": 40
+                },
+                {
+                  "groupId": "EG001",
+                  "numEvents": 1,
+                  "numAffected": 1,
+                  "numAtRisk": 40
+                }
+              ]
+            },
+            {
+              "term": "rash",
+              "organSystem": "Skin and subcutaneous tissue disorders",
+              "assessmentType": "SYSTEMATIC_ASSESSMENT",
+              "stats": [
+                {
+                  "groupId": "EG000",
+                  "numEvents": 1,
+                  "numAffected": 1,
+                  "numAtRisk": 40
+                },
+                {
+                  "groupId": "EG001",
+                  "numEvents": 0,
+                  "numAffected": 0,
+                  "numAtRisk": 40
+                }
+              ]
+            }
+          ]
+        },
+        "moreInfoModule": {
+          "certainAgreement": {
+            "piSponsorEmployee": true
+          },
+          "pointOfContact": {
+            "title": "Dr. Jie Dong",
+            "organization": "Peking University First Hospital",
+            "email": "jie.dong@bjmu.edu.cn",
+            "phone": "+86 010 66551708"
+          }
+        }
+      },
+      "derivedSection": {
+        "miscInfoModule": {
+          "versionHolder": "2026-12-18"
+        },
+        "interventionBrowseModule": {
+          "meshes": [
+            {
+              "id": "D014640",
+              "term": "Vancomycin"
+            },
+            {
+              "id": "D000077266",
+              "term": "Moxifloxacin"
+            },
+            {
+              "id": "D002442",
+              "term": "Ceftazidime"
+            }
+          ],
+          "ancestors": [
+            {
+              "id": "D006020",
+              "term": "Glycopeptides"
+            },
+            {
+              "id": "D006001",
+              "term": "Glycoconjugates"
+            },
+            {
+              "id": "D002241",
+              "term": "Carbohydrates"
+            },
+            {
+              "id": "D010455",
+              "term": "Peptides"
+            },
+            {
+              "id": "D000602",
+              "term": "Amino Acids, Peptides, and Proteins"
+            },
+            {
+              "id": "D024841",
+              "term": "Fluoroquinolones"
+            },
+            {
+              "id": "D042462",
+              "term": "4-Quinolones"
+            },
+            {
+              "id": "D015363",
+              "term": "Quinolones"
+            },
+            {
+              "id": "D011804",
+              "term": "Quinolines"
+            },
+            {
+              "id": "D006574",
+              "term": "Heterocyclic Compounds, 2-Ring"
+            },
+            {
+              "id": "D000072471",
+              "term": "Heterocyclic Compounds, Fused-Ring"
+            },
+            {
+              "id": "D006571",
+              "term": "Heterocyclic Compounds"
+            },
+            {
+              "id": "D002509",
+              "term": "Cephaloridine"
+            },
+            {
+              "id": "D002511",
+              "term": "Cephalosporins"
+            },
+            {
+              "id": "D047090",
+              "term": "beta-Lactams"
+            },
+            {
+              "id": "D007769",
+              "term": "Lactams"
+            },
+            {
+              "id": "D000577",
+              "term": "Amides"
+            },
+            {
+              "id": "D009930",
+              "term": "Organic Chemicals"
+            },
+            {
+              "id": "D013843",
+              "term": "Thiazines"
+            },
+            {
+              "id": "D013457",
+              "term": "Sulfur Compounds"
+            }
+          ]
+        }
+      },
+      "hasResults": true
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02593201",
+          "orgStudyIdInfo": {
+            "id": "PPDNA"
+          },
+          "organization": {
+            "fullName": "Chinese University of Hong Kong",
+            "class": "OTHER"
+          },
+          "briefTitle": "The Efficacy of Prolonged Antibiotic Therapy for the Prevention of Relapsing Peritonitis in Peritoneal Dialysis Patients With High Dialysis Effluent Bacterial DNA Fragment Levels"
+        },
+        "statusModule": {
+          "statusVerifiedDate": "2019-11",
+          "overallStatus": "COMPLETED",
+          "expandedAccessInfo": {
+            "hasExpandedAccess": false
+          },
+          "startDateStruct": {
+            "date": "2016-02-26",
+            "type": "ACTUAL"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2018-12-31",
+            "type": "ACTUAL"
+          },
+          "completionDateStruct": {
+            "date": "2019-06-30",
+            "type": "ACTUAL"
+          },
+          "studyFirstSubmitDate": "2015-10-29",
+          "studyFirstSubmitQcDate": "2015-10-29",
+          "studyFirstPostDateStruct": {
+            "date": "2015-11-02",
+            "type": "ESTIMATED"
+          },
+          "lastUpdateSubmitDate": "2019-11-11",
+          "lastUpdatePostDateStruct": {
+            "date": "2019-11-13",
+            "type": "ACTUAL"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "responsibleParty": {
+            "type": "PRINCIPAL_INVESTIGATOR",
+            "investigatorFullName": "Cheuk-Chun SZETO",
+            "investigatorTitle": "Professor",
+            "investigatorAffiliation": "Chinese University of Hong Kong"
+          },
+          "leadSponsor": {
+            "name": "Chinese University of Hong Kong",
+            "class": "OTHER"
+          }
+        },
+        "oversightModule": {
+          "oversightHasDmc": false
+        },
+        "descriptionModule": {
+          "briefSummary": "Peritoneal dialysis (PD) is the first-line treatment of end stage renal disease (ESRD) in Hong Kong. Despite the advances in antibiotic therapy and connecting system, recurrent peritonitis remains the major cause of peritoneal failure. A recent study showed that an elevated bacterial DNA fragment levels in PD effluent 5 days prior to the completion of antibiotics predicts the development of relapsing or recurrent peritonitis episodes. We hypothesize that prolonged antibiotic therapy in PD patients with peritonitis and high PD effluent bacterial DNA fragment levels could prevent the development of relapsing and recurrent peritonitis. We plan to conduct a randomized control study of 360 patients with PD peritonitis. After inform consent, they will be randomized to receive one additional week of the effective antibiotic treatment (the Preemptive Treatment Group) or no additional treatment (the Control Group). Specimens of PD effluent will be collected 5 days prior to the completion of antibiotics for the measurement of bacterial DNA fragments. All patients will be followed for 6 months after completion of antibiotic therapy for the development of relapsing, recurrent, or repeat peritonitis episodes. Our study will determine the efficacy of a test-before-treat algorithm that could reduce the incidence of relapsing and recurrent peritonitis and, at the same time, minimize the unnecessary use of prolonged antibiotic treatment."
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Peritoneal Dialysis"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "PREVENTION",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 358,
+            "type": "ACTUAL"
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Treatment",
+              "type": "EXPERIMENTAL",
+              "description": "One extra week of antibiotic therapy",
+              "interventionNames": [
+                "Drug: Extended antibiotics (cefazolin or ceftazidime)"
+              ]
+            },
+            {
+              "label": "Control",
+              "type": "SHAM_COMPARATOR",
+              "description": "No extra antibiotics",
+              "interventionNames": [
+                "Drug: Usual antibiotics (cefazolin or ceftazidime)"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Extended antibiotics (cefazolin or ceftazidime)",
+              "description": "To continue with the existing effective antibiotic therapy for one extra week",
+              "armGroupLabels": [
+                "Treatment"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Usual antibiotics (cefazolin or ceftazidime)",
+              "description": "Usual duration of effective antibiotic therapy therapy",
+              "armGroupLabels": [
+                "Control"
+              ]
+            }
+          ]
+        },
+        "outcomesModule": {
+          "primaryOutcomes": [
+            {
+              "measure": "relapsing peritonitis episodes",
+              "timeFrame": "6 months"
+            },
+            {
+              "measure": "repeat peritonitis episodes",
+              "timeFrame": "6 months"
+            },
+            {
+              "measure": "recurrent peritonitis episodes",
+              "timeFrame": "6 months"
+            }
+          ],
+          "secondaryOutcomes": [
+            {
+              "measure": "peritonitis that requires hospitalization",
+              "timeFrame": "6 months"
+            },
+            {
+              "measure": "need of catheter removal",
+              "description": "by record review",
+              "timeFrame": "6 months"
+            },
+            {
+              "measure": "need of conversion to long-term hemodialysis",
+              "description": "by record review",
+              "timeFrame": "6 months"
+            },
+            {
+              "measure": "death due to peritonitis",
+              "timeFrame": "6 months"
+            },
+            {
+              "measure": "all cause mortality",
+              "timeFrame": "6 months"
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients with peritoneal dialysis-related peritonitis\n\nExclusion Criteria:\n\n* Patients with fungal peritonitis\n* Patients with obvious surgical problems and require laparotomy",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "contactsLocationsModule": {
+          "locations": [
+            {
+              "facility": "Department of Medicine & Therapeutics, Prince of Wales Hospital",
+              "city": "Shatin",
+              "country": "Hong Kong",
+              "geoPoint": {
+                "lat": 22.38333,
+                "lon": 114.18333
+              }
+            }
+          ]
+        }
+      },
+      "derivedSection": {
+        "miscInfoModule": {
+          "versionHolder": "2026-12-18"
+        },
+        "interventionBrowseModule": {
+          "meshes": [
+            {
+              "id": "D002437",
+              "term": "Cefazolin"
+            },
+            {
+              "id": "D002442",
+              "term": "Ceftazidime"
+            }
+          ],
+          "ancestors": [
+            {
+              "id": "D002511",
+              "term": "Cephalosporins"
+            },
+            {
+              "id": "D047090",
+              "term": "beta-Lactams"
+            },
+            {
+              "id": "D007769",
+              "term": "Lactams"
+            },
+            {
+              "id": "D000577",
+              "term": "Amides"
+            },
+            {
+              "id": "D009930",
+              "term": "Organic Chemicals"
+            },
+            {
+              "id": "D013843",
+              "term": "Thiazines"
+            },
+            {
+              "id": "D013457",
+              "term": "Sulfur Compounds"
+            },
+            {
+              "id": "D006574",
+              "term": "Heterocyclic Compounds, 2-Ring"
+            },
+            {
+              "id": "D000072471",
+              "term": "Heterocyclic Compounds, Fused-Ring"
+            },
+            {
+              "id": "D006571",
+              "term": "Heterocyclic Compounds"
+            },
+            {
+              "id": "D002509",
+              "term": "Cephaloridine"
+            }
+          ]
+        }
+      },
+      "hasResults": false
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT05971537",
+          "orgStudyIdInfo": {
+            "id": "2016.513-T"
+          },
+          "organization": {
+            "fullName": "Alice Ho Miu Ling Nethersole Hospital",
+            "class": "OTHER"
+          },
+          "briefTitle": "Clinical Trial on Antibiotic-Lock in Tenckhoff Catheter for Relasping and Repeat Peritonitis",
+          "officialTitle": "Clinical Trial on Antibiotic-Lock in Tenckhoff Catheter for Relasping and Repeat Peritonitis"
+        },
+        "statusModule": {
+          "statusVerifiedDate": "2024-01",
+          "overallStatus": "UNKNOWN",
+          "lastKnownStatus": "RECRUITING",
+          "expandedAccessInfo": {
+            "hasExpandedAccess": false
+          },
+          "startDateStruct": {
+            "date": "2023-06-15",
+            "type": "ACTUAL"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2026-10",
+            "type": "ESTIMATED"
+          },
+          "completionDateStruct": {
+            "date": "2026-10",
+            "type": "ESTIMATED"
+          },
+          "studyFirstSubmitDate": "2023-05-23",
+          "studyFirstSubmitQcDate": "2023-07-25",
+          "studyFirstPostDateStruct": {
+            "date": "2023-08-02",
+            "type": "ACTUAL"
+          },
+          "lastUpdateSubmitDate": "2024-01-29",
+          "lastUpdatePostDateStruct": {
+            "date": "2024-01-31",
+            "type": "ACTUAL"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "responsibleParty": {
+            "type": "PRINCIPAL_INVESTIGATOR",
+            "investigatorFullName": "chan ping kwan",
+            "investigatorTitle": "Associate Consultant, Department of Medicine",
+            "investigatorAffiliation": "Alice Ho Miu Ling Nethersole Hospital"
+          },
+          "leadSponsor": {
+            "name": "Alice Ho Miu Ling Nethersole Hospital",
+            "class": "OTHER"
+          }
+        },
+        "oversightModule": {
+          "isFdaRegulatedDrug": false,
+          "isFdaRegulatedDevice": false,
+          "isUsExport": false
+        },
+        "descriptionModule": {
+          "briefSummary": "Biofilm formation is an important cause of catheter-related infection. In hemodialysis, use of an antibiotic-lock has been proven to be effective to manage such a complication with preservation of the central venous catheter. In peritoneal dialysis, while biofilm has been implicated in relapsing and repeat peritonitis, both of which are caused by the identical bacteria as in their preceding peritonitis episode, no adjunctive measure has been proven to be effective to eradicate the biofilm bacteria. As a result, Tenckhoff catheter removal is the only recommended option for the patients suffering from relapsing or repeat peritonitis. In this study, the investigators are going to investigate whether the use of an antibiotic-lock can be useful to eradicate the biofilm in the Tenckhoff catheter to prevent future episodes of peritonitis caused by the same organism.",
+          "detailedDescription": "STUDY OBJECTIVES This study aims to evaluate whether the use of antibiotic-lock in the Tenckhoff catheter can eradicate the biofilm within the catheter lumen, thereby preventing further episodes of relapsing of repeat peritonitis without catheter removal.\n\nMETHODS Total 46 patients are to be recruited\n\nWhen a PD patient, who has an episode of peritonitis treated successfully by IP antibiotics within the preceding 12 weeks, returns to the investigator's unit for peritonitis, the patient will be resumed on the same IP antibiotics treatment as in the last episode, while waiting for the PD effluent culture results. In the investigators' experience, the turnaround time of the microbiology report is usually 3-5 days. During this period, the patient should be closely monitored for the response to the antibiotics. The patient will be eligible for recruitment into this study if the same causative organism is confirmed subsequently. Another scenario is the absence of peritonitis symptoms, including PDE leukocyte count \\<100/mm3, yet there is a persistent growth of bacteria from the PDE after completion of 2-week antibiotic therapy. These patients are also eligible for study recruitment.\n\nAfter recruitment, the subject will be randomized into either the intervention arm or the control arm in a 1:1 manner. In the control arm, appropriate IP antibiotics are to be continued. The dosage and duration of antibiotics will fully follow the recommendation from the latest International Society for Peritoneal Dialysis (ISPD) peritonitis guidelines. In the case of persistent bacterial growth from PDE without peritonitis symptoms, IP antibiotics will be extended up to 2 weeks more. In the intervention arm, in addition to the appropriate IP antibiotics, an antibiotic-lock will be prepared by the same antibiotics. The investigators will follow the suggested data used in hemodialysis catheter for the concentration of different antibiotics to prepare the locking solution\n\nAll antibiotics are diluted into an appropriate amount of normal saline or water to achieve the desired concentration. The resulting locking solution will be instilled precisely to fill up the Tenckhoff catheter and the transfer set once a day by the renal nurses. Prior to that, the existing PD solution is drained out first. As such, a \"dry abdomen\" is maintained during antibiotic-lock dwelling in the Tenckhoff catheter. This is to ensure the antibiotic-lock solution can be maintained within the catheter lumen for a prolonged period of time. After a 6-hour dwell, the antibiotic-lock is drained out and usual PD schedule is resumed. Such a daily application of antibiotic lock shall last until the course of IP antibiotics is completed.\n\nRANDOMIZATION Randomization is carried out by drawing a consecutively numbered, sealed, opaque envelope containing a form indicating whether the subject is randomized into the intervention arm or control arm.\n\nSTUDY PARAMETERS The patients' demographics, including the age, gender, body mass index, PD vintage, etiology of end-stage renal disease, co-morbidities, together with the previous PD peritonitis history will be retrieved. The causative organisms of the current relapsing or repeat peritonitis are recorded.\n\nAfter recruitment into the study and the peritonitis episode has been cured successfully, all subjects will be followed for up to 6 months after completion of their IP antibiotics treatment.\n\nTERMINATION OF STUDY The subjects will be out from the trial when they have completed the study, or before the end of the study if their peritonitis is refractory to appropriate IP antibiotics rendering a need of timely Tenckhoff catheter removal, or at anytime the subjects decide to withdraw from the trial."
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Peritoneal Dialysis-associated Peritonitis"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "CROSSOVER",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 46,
+            "type": "ESTIMATED"
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "intervention arm",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "in addition to the appropriate IP antibiotics, an antibiotic-lock will be prepared by the same antibiotics. We will follow the suggested data used in hemodialysis catheter for the concentration of different antibiotics to prepare the locking solution The resulting locking solution will be instilled precisely to fill up the Tenckhoff catheter and the transfer set once a day. Prior to that, the existing PD solution is drained out first. As such, a \"dry abdomen\" is maintained during antibiotic-lock dwelling in the Tenckhoff catheter. This is to ensure the antibiotic-lock solution can be maintained within the catheter lumen for a prolonged period of time After a 6-hour dwell, the antibiotic-lock is drained out and usual PD schedule is resumed. Such a daily application of antibiotic lock shall last until the course of IP antibiotics is completed.",
+              "interventionNames": [
+                "Drug: antibiotic lock"
+              ]
+            },
+            {
+              "label": "control arm",
+              "type": "OTHER",
+              "description": "In the control arm, appropriate IP antibiotics are to be continued. The dosage and duration of antibiotics will fully follow the recommendation from the latest International Society for Peritoneal Dialysis (ISPD) peritonitis guidelines\n\n\\*For the subjects in the control arm who reach the defined primary end-point, they will automatically undergo crossover to the intervention arm to receive standard IP antibiotics together with the intra-catheter antibiotic-lock. They will be followed for another 6 months subsequently.",
+              "interventionNames": [
+                "Drug: conventional IP antibiotics"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "antibiotic lock",
+              "description": "In the intervention arm, in addition to the appropriate IP antibiotics, an antibiotic-lock will be prepared by the same antibiotics. We will follow the suggested data used in hemodialysis catheter for the concentration of different antibiotics to prepare the locking solution . Some commonly used antibiotics for the treatment of PD peritonitis with their suggested concentrations in the antibiotic-lock are quoted as below:\n\nCefazolin 10mg/mL Ceftazidime 10mg/mL Vancomycin 10mg/mL Gentamicin 5mg/mL Tienam 50mg/mL",
+              "armGroupLabels": [
+                "intervention arm"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "conventional IP antibiotics",
+              "description": "In the control arm, appropriate IP antibiotics are to be continued. The dosage and duration of antibiotics will fully follow the recommendation from the latest International Society for Peritoneal Dialysis (ISPD) peritonitis guidelines",
+              "armGroupLabels": [
+                "control arm"
+              ]
+            }
+          ]
+        },
+        "outcomesModule": {
+          "primaryOutcomes": [
+            {
+              "measure": "rate of developement of relapsing or repeat peritonitis",
+              "description": "Development of relapsing peritonitis (within 4 weeks of completion of antibiotics) or repeat peritonitis (between 4 to 12 weeks of completion of antibiotics) again",
+              "timeFrame": "6 month"
+            }
+          ],
+          "secondaryOutcomes": [
+            {
+              "measure": "rate of development of peritonitis due to same organism, beyond 12 weeks",
+              "description": "Development of peritonitis due to the same organism, beyond 12 weeks of completion of antibiotics",
+              "timeFrame": "6 month"
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* PD patients who suffer from Either relapsing peritonitis (within 4 weeks of completion of antibiotics) or repeat peritonitis (between 4 to 12 weeks of completion of antibiotics), in which the causative organism is confirmed to be identical to the one in the preceding peritonitis episode, or Persistent growth of bacteria from PD effluent (PDE) after completion of standard 2-week antibiotic treatment, despite the resolution of symptoms and PDE leukocyte count \\<100/mm3\n* Age \\> 18 years old\n* informed consent available\n\nExclusion Criteria:\n\n* Patients who do not respond to the appropriate IP antibiotics, evident by the persistence of peritonitis symptoms in which they should be referred for timely Tenchkoff catheter removal\n* Fungal or mycobacterial PD peritonitis\n* Co-existing exit site or tunnel tract infection\n* The presence of Tenckhoff catheter drainage dysfunction\n* \\<= 3 years old\n* Pregnant patients",
+          "healthyVolunteers": true,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "contactsLocationsModule": {
+          "centralContacts": [
+            {
+              "name": "Ping Kwan Chan",
+              "role": "CONTACT",
+              "phone": "26892000",
+              "email": "cpk618a@ha.org.hk"
+            }
+          ],
+          "overallOfficials": [
+            {
+              "name": "ping kwan chan",
+              "affiliation": "Alice Ho Miu Ling Nethersole Hospital",
+              "role": "PRINCIPAL_INVESTIGATOR"
+            }
+          ],
+          "locations": [
+            {
+              "facility": "Alice Ho Miu Ling Nethersole Hospital",
+              "status": "RECRUITING",
+              "city": "Tai Po",
+              "country": "Hong Kong",
+              "contacts": [
+                {
+                  "name": "ping kwan chan",
+                  "role": "CONTACT",
+                  "phone": "26892000",
+                  "email": "cpk618a@ha.org.hk"
+                }
+              ],
+              "geoPoint": {
+                "lat": 22.45007,
+                "lon": 114.16877
+              }
+            }
+          ]
+        },
+        "referencesModule": {
+          "references": [
+            {
+              "pmid": "27282851",
+              "type": "BACKGROUND",
+              "citation": "Li PK, Szeto CC, Piraino B, de Arteaga J, Fan S, Figueiredo AE, Fish DN, Goffin E, Kim YL, Salzer W, Struijk DG, Teitelbaum I, Johnson DW. ISPD Peritonitis Recommendations: 2016 Update on Prevention and Treatment. Perit Dial Int. 2016 Sep 10;36(5):481-508. doi: 10.3747/pdi.2016.00078. Epub 2016 Jun 9. No abstract available."
+            },
+            {
+              "pmid": "25548523",
+              "type": "BACKGROUND",
+              "citation": "Justo JA, Bookstaver PB. Antibiotic lock therapy: review of technique and logistical challenges. Infect Drug Resist. 2014 Dec 12;7:343-63. doi: 10.2147/IDR.S51388. eCollection 2014."
+            },
+            {
+              "pmid": "30858288",
+              "type": "BACKGROUND",
+              "citation": "Wong SS, Lau WY, Chan PK, Wan CK, Cheng YL. Extended Experience in the Use of Antibiotic Lock for Eradication of Biofilm Bacteria on Tenckhoff Catheter. Perit Dial Int. 2019 Mar-Apr;39(2):187-190. doi: 10.3747/pdi.2018.00098."
+            }
+          ]
+        },
+        "ipdSharingStatementModule": {
+          "ipdSharing": "NO"
+        }
+      },
+      "derivedSection": {
+        "miscInfoModule": {
+          "versionHolder": "2026-12-18"
+        }
+      },
+      "hasResults": false
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02926846",
+          "orgStudyIdInfo": {
+            "id": "2013.201"
+          },
+          "organization": {
+            "fullName": "Alice Ho Miu Ling Nethersole Hospital",
+            "class": "OTHER"
+          },
+          "briefTitle": "IV Antibiotics With Lavage for Severe PD Peritonitis",
+          "officialTitle": "Randomized Trial on Intravenous Antibiotics With Adjunctive Lavage for Severe Peritoneal-dialysis Related Peritonitis"
+        },
+        "statusModule": {
+          "statusVerifiedDate": "2018-01",
+          "overallStatus": "COMPLETED",
+          "expandedAccessInfo": {
+            "hasExpandedAccess": false
+          },
+          "startDateStruct": {
+            "date": "2014-03"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2017-11",
+            "type": "ACTUAL"
+          },
+          "completionDateStruct": {
+            "date": "2018-01",
+            "type": "ACTUAL"
+          },
+          "studyFirstSubmitDate": "2016-10-01",
+          "studyFirstSubmitQcDate": "2016-10-05",
+          "studyFirstPostDateStruct": {
+            "date": "2016-10-06",
+            "type": "ESTIMATED"
+          },
+          "lastUpdateSubmitDate": "2018-01-29",
+          "lastUpdatePostDateStruct": {
+            "date": "2018-01-31",
+            "type": "ACTUAL"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "responsibleParty": {
+            "type": "PRINCIPAL_INVESTIGATOR",
+            "investigatorFullName": "Steve Siu-Man Wong",
+            "investigatorTitle": "Associate Consultant",
+            "investigatorAffiliation": "Alice Ho Miu Ling Nethersole Hospital"
+          },
+          "leadSponsor": {
+            "name": "Alice Ho Miu Ling Nethersole Hospital",
+            "class": "OTHER"
+          }
+        },
+        "oversightModule": {
+          "oversightHasDmc": false
+        },
+        "descriptionModule": {
+          "briefSummary": "This is a randomized controlled trial to evaluate whether a switch to intravenous antibiotics with adjunctive lavage can improve the outcome of severe peritoneal dialysis related peritonitis.",
+          "detailedDescription": "The standard treatment of peritoneal dialysis (PD) related peritonitis is intraperitoneal (IP) antibiotics. In severe cases not responding to the IP antibiotics treatment, timely Tenckhoff catheter removal is needed. There is no known adjunctive measure that can improve the clinical outcome of the patients suffering from severe PD peritonitis.\n\nBased on the past experience in the investigators' center, switching IP to intravenous route of antibiotics administration, together with adjunctive lavage was proposed to improve the clinical outcome of severe PD peritonitis, in particular a possible improved catheter salvage rate. This method will be evaluated in the present clinical trial."
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Peritonitis",
+            "Kidney Failure"
+          ],
+          "keywords": [
+            "Peritoneal dialysis",
+            "Lavage"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 46,
+            "type": "ACTUAL"
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Lavage arm",
+              "type": "EXPERIMENTAL",
+              "description": "Intravenous vancomycin \\& gentamicin with adjunctive lavage",
+              "interventionNames": [
+                "Drug: Intravenous vancomycin & gentamicin with adjunctive lavage"
+              ]
+            },
+            {
+              "label": "Standard treatment arm",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "Intraperitoneal vancomycin \\& gentamicin",
+              "interventionNames": [
+                "Drug: Intraperitoneal vancomycin & gentamicin"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Intravenous vancomycin & gentamicin with adjunctive lavage",
+              "description": "Intravenous vancomycin and gentamicin are administered, together with adjunctive lavage performed by automated peritoneal dialysis machine over 48 to 72 hours.\n\n(choice of antibiotic is adjusted in accordance with the microbiology report when available)",
+              "armGroupLabels": [
+                "Lavage arm"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Intraperitoneal vancomycin & gentamicin",
+              "description": "Intraperitoneal vancomycin and gentamicin are administered, with the usual continuous ambulatory peritoneal dialysis schedule maintained.\n\n(choice of antibiotic is adjusted in accordance with the microbiology report when available)",
+              "armGroupLabels": [
+                "Standard treatment arm"
+              ]
+            }
+          ]
+        },
+        "outcomesModule": {
+          "primaryOutcomes": [
+            {
+              "measure": "Peritoneal dialysate effluent (PDE) white cell count and bacterial culture",
+              "timeFrame": "PDE is monitored every 48 hours, until white cell count <100/mm3 and bacterial culture is negative; assessed up to 3 weeks"
+            },
+            {
+              "measure": "Number of participants requiring Tenckhoff catheter removal",
+              "timeFrame": "Tenckhoff catheter removal is arranged when there is no clinical response after 5 days of treatment"
+            }
+          ],
+          "secondaryOutcomes": [
+            {
+              "measure": "Number of participants developing relapsing peritonitis",
+              "timeFrame": "All participants are observed for any peritonitis within 4 weeks of completion of antibiotics treatment"
+            },
+            {
+              "measure": "Number of participants requiring hospitalization",
+              "timeFrame": "All participants are observed for any hospitalization within 12 weeks of completion of antibiotics treatment"
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Prevalent PD patients with age \\>= 18 years old suffering from PD peritonitis\n* PD effluent white cell count \\>1090/mm2 on peritonitis day 3\n* Lack of clinical response\n* Informed consent available\n\nExclusion Criteria:\n\n* PD peritonitis in association with exit site or tunnel infection\n* Relapsing peritonitis (i.e. peritonitis caused by same organism within 4 weeks after completion of antibiotics therapy)\n* Fungal peritonitis\n* Mycobacterial peritonitis (both tuberculosis and non-tuberculosis species)\n* Clinical suspicion of surgical peritonitis\n* Penicillin- or cephalosporin allergy, that cefazolin and ceftazidime could not be used",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "contactsLocationsModule": {
+          "overallOfficials": [
+            {
+              "name": "Siu-Man Wong, MBChB, FRCPC",
+              "affiliation": "Alice Ho Miu Ling Nethersole Hospital",
+              "role": "PRINCIPAL_INVESTIGATOR"
+            }
+          ],
+          "locations": [
+            {
+              "facility": "Alice Ho Miu Ling Nethersole Hospital",
+              "city": "Hong Kong",
+              "country": "Hong Kong",
+              "geoPoint": {
+                "lat": 22.27832,
+                "lon": 114.17469
+              }
+            }
+          ]
+        },
+        "ipdSharingStatementModule": {
+          "ipdSharing": "UNDECIDED"
+        }
+      },
+      "derivedSection": {
+        "miscInfoModule": {
+          "versionHolder": "2026-12-18"
+        },
+        "conditionBrowseModule": {
+          "meshes": [
+            {
+              "id": "D010538",
+              "term": "Peritonitis"
+            },
+            {
+              "id": "D051437",
+              "term": "Renal Insufficiency"
+            }
+          ],
+          "ancestors": [
+            {
+              "id": "D059413",
+              "term": "Intraabdominal Infections"
+            },
+            {
+              "id": "D007239",
+              "term": "Infections"
+            },
+            {
+              "id": "D010532",
+              "term": "Peritoneal Diseases"
+            },
+            {
+              "id": "D004066",
+              "term": "Digestive System Diseases"
+            },
+            {
+              "id": "D007674",
+              "term": "Kidney Diseases"
+            },
+            {
+              "id": "D014570",
+              "term": "Urologic Diseases"
+            },
+            {
+              "id": "D052776",
+              "term": "Female Urogenital Diseases"
+            },
+            {
+              "id": "D005261",
+              "term": "Female Urogenital Diseases and Pregnancy Complications"
+            },
+            {
+              "id": "D000091642",
+              "term": "Urogenital Diseases"
+            },
+            {
+              "id": "D052801",
+              "term": "Male Urogenital Diseases"
+            }
+          ]
+        },
+        "interventionBrowseModule": {
+          "meshes": [
+            {
+              "id": "D005839",
+              "term": "Gentamicins"
+            }
+          ],
+          "ancestors": [
+            {
+              "id": "D000617",
+              "term": "Aminoglycosides"
+            },
+            {
+              "id": "D006027",
+              "term": "Glycosides"
+            },
+            {
+              "id": "D002241",
+              "term": "Carbohydrates"
+            }
+          ]
+        }
+      },
+      "hasResults": false
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01271088",
+          "orgStudyIdInfo": {
+            "id": "EUTF 2010/32"
+          },
+          "organization": {
+            "fullName": "TC Erciyes University",
+            "class": "OTHER"
+          },
+          "briefTitle": "Protective Effect of N-acetylcysteine Against From Ototoxicity",
+          "officialTitle": "Phase 3 Study of Protective Effect of N-acetylcysteine Against From Ototoxicity"
+        },
+        "statusModule": {
+          "statusVerifiedDate": "2011-11",
+          "overallStatus": "COMPLETED",
+          "expandedAccessInfo": {
+            "hasExpandedAccess": false
+          },
+          "startDateStruct": {
+            "date": "2010-06"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2011-11",
+            "type": "ACTUAL"
+          },
+          "completionDateStruct": {
+            "date": "2011-11",
+            "type": "ACTUAL"
+          },
+          "studyFirstSubmitDate": "2011-01-05",
+          "studyFirstSubmitQcDate": "2011-01-05",
+          "studyFirstPostDateStruct": {
+            "date": "2011-01-06",
+            "type": "ESTIMATED"
+          },
+          "lastUpdateSubmitDate": "2011-11-15",
+          "lastUpdatePostDateStruct": {
+            "date": "2011-11-16",
+            "type": "ESTIMATED"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "responsibleParty": {
+            "type": "PRINCIPAL_INVESTIGATOR",
+            "investigatorFullName": "Ismail Kocyigit",
+            "investigatorTitle": "TC Erciyes University Department of Nephrology",
+            "investigatorAffiliation": "TC Erciyes University"
+          },
+          "leadSponsor": {
+            "name": "TC Erciyes University",
+            "class": "OTHER"
+          }
+        },
+        "oversightModule": {
+          "oversightHasDmc": true
+        },
+        "descriptionModule": {
+          "briefSummary": "Peritonitis is currently one of the leading complications of continuous ambulatory peritoneal dialysis (CAPD). Aminoglycosides and vancomycin are used in the treatment of CAPD peritonitis despite their potential risk for ototoxicity. NAC is a molecule used in the treatment and prophylaxis of many diseases related to oxidative stress. The aim of this study was to examine whether ototoxicity due to antibiotics used in the treatment of CAPD peritonitis can be prevented by N-acetylcysteine",
+          "detailedDescription": "NAC, a thiol-containing antioxidant because of this,we want to investigate antioxidant status."
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Hearing Loss, Extreme"
+          ],
+          "keywords": [
+            "ototoxicity",
+            "aminoglycoside",
+            "vancomycine",
+            "peritoneal dialysis",
+            "peritonitis"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2",
+            "PHASE3"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "PREVENTION",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 60,
+            "type": "ACTUAL"
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "N-acetylcysteine",
+              "type": "EXPERIMENTAL",
+              "description": "N-acetylcysteine: Experimental N-acetylcysteine 600 mg twice daily + vancomycine and/or amikacin",
+              "interventionNames": [
+                "Drug: N-acetylcysteine"
+              ]
+            },
+            {
+              "label": "Control",
+              "type": "NO_INTERVENTION",
+              "description": "Vancomycine and/or amikacin alone",
+              "interventionNames": [
+                "Drug: N-acetylcysteine"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "N-acetylcysteine",
+              "description": "N-acetylcysteine 600 mg twice a day,one week after administration of antibiotics",
+              "armGroupLabels": [
+                "Control",
+                "N-acetylcysteine"
+              ],
+              "otherNames": [
+                "NAC"
+              ]
+            }
+          ]
+        },
+        "outcomesModule": {
+          "primaryOutcomes": [
+            {
+              "measure": "Threshold hearing levels",
+              "description": "Ototoxicity was defined as an increase in the auditory threshold by at least 20 dB at any one test frequency, or at least 10 dB at any two adjacent frequencies, or loss of response at three consecutive frequencies between the baseline and follow-up studies in the worse ear.",
+              "timeFrame": "4 weeks"
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* End-stage renal disease\n* Undergoing continuous ambulatory peritoneal dialysis as a renal replacement therapy\n* Developing the first continuous ambulatory peritoneal dialysis related peritonitis episode\n\nExclusion Criteria:\n\n* Being treated with aminoglycoside antibiotics and vancomycine within the previous 3 months\n* Detection of mechanical occlusion of external ear\n* Having signs of disturbed integrity of tympanic membrane on otoscopy or tympanometry\n* History of a continuous ambulatory peritoneal dialysis related peritonitis",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "maximumAge": "65 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "contactsLocationsModule": {
+          "overallOfficials": [
+            {
+              "name": "Ismail Kocyigit, MD",
+              "affiliation": "TC Erciyes University",
+              "role": "PRINCIPAL_INVESTIGATOR"
+            }
+          ],
+          "locations": [
+            {
+              "facility": "Erciyes University",
+              "city": "Kayseri",
+              "zip": "38039",
+              "country": "Turkey (T\u00fcrkiye)",
+              "geoPoint": {
+                "lat": 38.73222,
+                "lon": 35.48528
+              }
+            }
+          ]
+        },
+        "referencesModule": {
+          "references": [
+            {
+              "pmid": "25073872",
+              "type": "DERIVED",
+              "citation": "Kocyigit I, Vural A, Unal A, Sipahioglu MH, Yucel HE, Aydemir S, Yazici C, Ilhan Sahin M, Oymak O, Tokgoz B. Preventing amikacin related ototoxicity with N-acetylcysteine in patients undergoing peritoneal dialysis. Eur Arch Otorhinolaryngol. 2015 Oct;272(10):2611-20. doi: 10.1007/s00405-014-3207-z. Epub 2014 Jul 30."
+            }
+          ]
+        }
+      },
+      "derivedSection": {
+        "miscInfoModule": {
+          "versionHolder": "2026-12-18"
+        },
+        "conditionBrowseModule": {
+          "meshes": [
+            {
+              "id": "D003638",
+              "term": "Deafness"
+            },
+            {
+              "id": "D000081015",
+              "term": "Ototoxicity"
+            },
+            {
+              "id": "D010538",
+              "term": "Peritonitis"
+            }
+          ],
+          "ancestors": [
+            {
+              "id": "D034381",
+              "term": "Hearing Loss"
+            },
+            {
+              "id": "D006311",
+              "term": "Hearing Disorders"
+            },
+            {
+              "id": "D004427",
+              "term": "Ear Diseases"
+            },
+            {
+              "id": "D010038",
+              "term": "Otorhinolaryngologic Diseases"
+            },
+            {
+              "id": "D012678",
+              "term": "Sensation Disorders"
+            },
+            {
+              "id": "D009461",
+              "term": "Neurologic Manifestations"
+            },
+            {
+              "id": "D009422",
+              "term": "Nervous System Diseases"
+            },
+            {
+              "id": "D012816",
+              "term": "Signs and Symptoms"
+            },
+            {
+              "id": "D013568",
+              "term": "Pathological Conditions, Signs and Symptoms"
+            },
+            {
+              "id": "D010335",
+              "term": "Pathologic Processes"
+            },
+            {
+              "id": "D064420",
+              "term": "Drug-Related Side Effects and Adverse Reactions"
+            },
+            {
+              "id": "D064419",
+              "term": "Chemically-Induced Disorders"
+            },
+            {
+              "id": "D011832",
+              "term": "Radiation Injuries"
+            },
+            {
+              "id": "D014947",
+              "term": "Wounds and Injuries"
+            },
+            {
+              "id": "D059413",
+              "term": "Intraabdominal Infections"
+            },
+            {
+              "id": "D007239",
+              "term": "Infections"
+            },
+            {
+              "id": "D010532",
+              "term": "Peritoneal Diseases"
+            },
+            {
+              "id": "D004066",
+              "term": "Digestive System Diseases"
+            }
+          ]
+        },
+        "interventionBrowseModule": {
+          "meshes": [
+            {
+              "id": "D000111",
+              "term": "Acetylcysteine"
+            }
+          ],
+          "ancestors": [
+            {
+              "id": "D003545",
+              "term": "Cysteine"
+            },
+            {
+              "id": "D000603",
+              "term": "Amino Acids, Sulfur"
+            },
+            {
+              "id": "D013457",
+              "term": "Sulfur Compounds"
+            },
+            {
+              "id": "D009930",
+              "term": "Organic Chemicals"
+            },
+            {
+              "id": "D000596",
+              "term": "Amino Acids"
+            },
+            {
+              "id": "D000602",
+              "term": "Amino Acids, Peptides, and Proteins"
+            }
+          ]
+        }
+      },
+      "hasResults": false
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01131468",
+          "orgStudyIdInfo": {
+            "id": "OTOTOXICITY RESEARCH IN PD"
+          },
+          "organization": {
+            "fullName": "TC Erciyes University",
+            "class": "OTHER"
+          },
+          "briefTitle": "Prevention of Drug Induced Ototoxicity in Peritoneal Dialysis Patients by N-Acetylcysteine",
+          "officialTitle": "The Evaluation of the Protective Effect of N-Acetylcysteine Against Drug Induced Ototoxicity in Peritoneal Dialysis Patients"
+        },
+        "statusModule": {
+          "statusVerifiedDate": "2010-03",
+          "overallStatus": "COMPLETED",
+          "expandedAccessInfo": {
+            "hasExpandedAccess": false
+          },
+          "startDateStruct": {
+            "date": "2008-02"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2010-04",
+            "type": "ACTUAL"
+          },
+          "completionDateStruct": {
+            "date": "2010-05",
+            "type": "ACTUAL"
+          },
+          "studyFirstSubmitDate": "2010-05-17",
+          "studyFirstSubmitQcDate": "2010-05-26",
+          "studyFirstPostDateStruct": {
+            "date": "2010-05-27",
+            "type": "ESTIMATED"
+          },
+          "lastUpdateSubmitDate": "2010-05-26",
+          "lastUpdatePostDateStruct": {
+            "date": "2010-05-27",
+            "type": "ESTIMATED"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "TC Erciyes University",
+            "class": "OTHER"
+          }
+        },
+        "descriptionModule": {
+          "briefSummary": "The purpose of this study is to determine whether N-acetylcysteine is effective in the prevention of hearing loss in both ears due to aminoglycoside and/or vancomycine induced ototoxicity in peritoneal dialysis patients."
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Drug-induced Ototoxicity in Peritoneal Dialysis Patients"
+          ],
+          "keywords": [
+            "ototoxicity",
+            "aminoglycoside",
+            "vancomycine",
+            "peritoneal dialysis",
+            "peritonitis"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "PREVENTION",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 60,
+            "type": "ACTUAL"
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "N-acetylcysteine",
+              "type": "EXPERIMENTAL",
+              "description": "N-acetylcysteine 600 mg twice daily + vancomycine and/or amikacin",
+              "interventionNames": [
+                "Drug: N-acetylcysteine"
+              ]
+            },
+            {
+              "label": "Controls",
+              "type": "NO_INTERVENTION",
+              "description": "Vancomycine and/or amikacin alone",
+              "interventionNames": [
+                "Drug: N-acetylcysteine"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "N-acetylcysteine",
+              "description": "N-acetylcysteine 600 mg twice daily or vancomycine+amikacin alone",
+              "armGroupLabels": [
+                "Controls",
+                "N-acetylcysteine"
+              ]
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* End-stage renal disease\n* Undergoing continuous ambulatory peritoneal dialysis as a renal replacement therapy\n* Clinical diagnosis of a peritonitis episode in a continuous ambulatory peritoneal dialysis patient\n* Developing the first continuous ambulatory peritoneal dialysis related peritonitis episode\n\nExclusion Criteria:\n\n* Being treated with aminoglycoside antibiotics and vancomycine within the previous 3 months\n* Detection of mechanical occlusion of external ear\n* Having signs of disturbed integrity of tympanic membrane on otoscopy or tympanometry\n* History of a continuous ambulatory peritoneal dialysis related peritonitis",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "maximumAge": "70 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "contactsLocationsModule": {
+          "overallOfficials": [
+            {
+              "name": "Bulent Tokgoz, MD",
+              "affiliation": "Erciyes University School of Medicine",
+              "role": "PRINCIPAL_INVESTIGATOR"
+            }
+          ],
+          "locations": [
+            {
+              "facility": "Erciyes University School of Medicine Department of Nephrology",
+              "city": "Kayseri",
+              "zip": "38039",
+              "country": "Turkey (T\u00fcrkiye)",
+              "geoPoint": {
+                "lat": 38.73222,
+                "lon": 35.48528
+              }
+            }
+          ]
+        },
+        "referencesModule": {
+          "references": [
+            {
+              "pmid": "21551083",
+              "type": "DERIVED",
+              "citation": "Tokgoz B, Ucar C, Kocyigit I, Somdas M, Unal A, Vural A, Sipahioglu M, Oymak O, Utas C. Protective effect of N-acetylcysteine from drug-induced ototoxicity in uraemic patients with CAPD peritonitis. Nephrol Dial Transplant. 2011 Dec;26(12):4073-8. doi: 10.1093/ndt/gfr211. Epub 2011 May 6."
+            }
+          ]
+        }
+      },
+      "derivedSection": {
+        "miscInfoModule": {
+          "versionHolder": "2026-12-18"
+        },
+        "conditionBrowseModule": {
+          "meshes": [
+            {
+              "id": "D000081015",
+              "term": "Ototoxicity"
+            },
+            {
+              "id": "D010538",
+              "term": "Peritonitis"
+            }
+          ],
+          "ancestors": [
+            {
+              "id": "D004427",
+              "term": "Ear Diseases"
+            },
+            {
+              "id": "D010038",
+              "term": "Otorhinolaryngologic Diseases"
+            },
+            {
+              "id": "D010335",
+              "term": "Pathologic Processes"
+            },
+            {
+              "id": "D013568",
+              "term": "Pathological Conditions, Signs and Symptoms"
+            },
+            {
+              "id": "D064420",
+              "term": "Drug-Related Side Effects and Adverse Reactions"
+            },
+            {
+              "id": "D064419",
+              "term": "Chemically-Induced Disorders"
+            },
+            {
+              "id": "D011832",
+              "term": "Radiation Injuries"
+            },
+            {
+              "id": "D014947",
+              "term": "Wounds and Injuries"
+            },
+            {
+              "id": "D059413",
+              "term": "Intraabdominal Infections"
+            },
+            {
+              "id": "D007239",
+              "term": "Infections"
+            },
+            {
+              "id": "D010532",
+              "term": "Peritoneal Diseases"
+            },
+            {
+              "id": "D004066",
+              "term": "Digestive System Diseases"
+            }
+          ]
+        },
+        "interventionBrowseModule": {
+          "meshes": [
+            {
+              "id": "D000111",
+              "term": "Acetylcysteine"
+            }
+          ],
+          "ancestors": [
+            {
+              "id": "D003545",
+              "term": "Cysteine"
+            },
+            {
+              "id": "D000603",
+              "term": "Amino Acids, Sulfur"
+            },
+            {
+              "id": "D013457",
+              "term": "Sulfur Compounds"
+            },
+            {
+              "id": "D009930",
+              "term": "Organic Chemicals"
+            },
+            {
+              "id": "D000596",
+              "term": "Amino Acids"
+            },
+            {
+              "id": "D000602",
+              "term": "Amino Acids, Peptides, and Proteins"
+            }
+          ]
+        }
+      },
+      "hasResults": false
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT01785641",
+          "orgStudyIdInfo": {
+            "id": "RA56/006"
+          },
+          "organization": {
+            "fullName": "Chulalongkorn University",
+            "class": "OTHER"
+          },
+          "briefTitle": "Single Versus Combined Antibiotic Therapy for Bacterial Peritonitis in CAPD Patients",
+          "officialTitle": "Single Versus Combined Antibiotic Therapy for Bacterial Peritonitis in Continuous Ambulatory Peritoneal Dialysis Patients"
+        },
+        "statusModule": {
+          "statusVerifiedDate": "2013-02",
+          "overallStatus": "COMPLETED",
+          "expandedAccessInfo": {
+            "hasExpandedAccess": false
+          },
+          "startDateStruct": {
+            "date": "2012-12",
+            "type": "ACTUAL"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2013-12",
+            "type": "ACTUAL"
+          },
+          "completionDateStruct": {
+            "date": "2013-12",
+            "type": "ACTUAL"
+          },
+          "studyFirstSubmitDate": "2013-01-30",
+          "studyFirstSubmitQcDate": "2013-02-06",
+          "studyFirstPostDateStruct": {
+            "date": "2013-02-07",
+            "type": "ESTIMATED"
+          },
+          "lastUpdateSubmitDate": "2024-02-20",
+          "lastUpdatePostDateStruct": {
+            "date": "2024-02-21",
+            "type": "ACTUAL"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "responsibleParty": {
+            "type": "SPONSOR"
+          },
+          "leadSponsor": {
+            "name": "Chulalongkorn University",
+            "class": "OTHER"
+          }
+        },
+        "oversightModule": {
+          "oversightHasDmc": true
+        },
+        "descriptionModule": {
+          "briefSummary": "To compare the efficacy of single versus combined antibiotic therapy for bacterial peritonitis in CAPD patients.",
+          "detailedDescription": "To compare relapse and recurrent rate of peritonitis between single and combined antibiotic regimens for bacterial peritonitis in CAPD patients."
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Peritonitis"
+          ],
+          "keywords": [
+            "peritoneal dialysis",
+            "peritonitis"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "NA"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "SINGLE",
+              "whoMasked": [
+                "PARTICIPANT"
+              ]
+            }
+          },
+          "enrollmentInfo": {
+            "count": 300,
+            "type": "ACTUAL"
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "ceftazidime+ciprofloxacin",
+              "type": "EXPERIMENTAL",
+              "description": "2 synergistic antibiotics(ceftazidime IP and ciprofloxacin po for gram negative bacterial peritonitis)",
+              "interventionNames": [
+                "Drug: ceftazidime+ciprofloxacin"
+              ]
+            },
+            {
+              "label": "ceftazidime monotherapy",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "ceftazidime IP for gram negative bacterial peritonitis",
+              "interventionNames": [
+                "Drug: ceftazidime monotherapy"
+              ]
+            },
+            {
+              "label": "cefazolin+gentamicin",
+              "type": "EXPERIMENTAL",
+              "description": "cefazolin IP and gentamicin IP for gram positive bacterial peritonitis",
+              "interventionNames": [
+                "Drug: cefazolin+gentamicin"
+              ]
+            },
+            {
+              "label": "cefazolin monotherapy",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "cefazolin IP for gram positive bacterial peritonitis",
+              "interventionNames": [
+                "Drug: cefazolin monotherapy"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "ceftazidime+ciprofloxacin",
+              "description": "2 synergistic antibiotics: ceftazidime IP + ciprofloxacin po for gram negative bacterial peritonitis",
+              "armGroupLabels": [
+                "ceftazidime+ciprofloxacin"
+              ],
+              "otherNames": [
+                "combined antibiotic therapy"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "ceftazidime monotherapy",
+              "description": "ceftazidime IP for gram negative bacterial peritonitis",
+              "armGroupLabels": [
+                "ceftazidime monotherapy"
+              ],
+              "otherNames": [
+                "monotherapy"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "cefazolin+gentamicin",
+              "description": "cefazolin IP + gentamicin IP for gram positive bacterial peritonitis",
+              "armGroupLabels": [
+                "cefazolin+gentamicin"
+              ],
+              "otherNames": [
+                "combined antibiotic therapy"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "cefazolin monotherapy",
+              "description": "cefazolin IP for gram positive bacterial peritonitis",
+              "armGroupLabels": [
+                "cefazolin monotherapy"
+              ],
+              "otherNames": [
+                "monotherapy"
+              ]
+            }
+          ]
+        },
+        "outcomesModule": {
+          "primaryOutcomes": [
+            {
+              "measure": "relapse or recurrent rate",
+              "timeFrame": "within 4 weeks after peritonitis treatment"
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* age \\>/= 18 years old\n* ESRD patients on continuous ambulatory peritoneal dialysis more than 4 weeks\n* presence of symptom or sign of peritonitis\n* presence of WBC \\>100cell/mm3 with PMN \\>50% in peritoneal dialysate or gram stain positive for gram positive or gram negative bacteria\n\nExclusion Criteria:\n\n* presence of polymicrobial organism, non-fermentative gram negative organism, fungus, mycobacteria in peritoneal fluid or culture-negative\n* peritonitis from the organisms that required combined antibiotic therapy according to ISPD guideline 2010\n* hospital-acquired peritonitis\n* presence of catheter-related infection\n* history of peritonitis within 4 weeks\n* currently taking antibiotic\n* allergic to the antibiotic that used in the study(penicillin or cephalosporin or quinolone or aminoglycoside)",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "15 Years",
+          "maximumAge": "75 Years",
+          "stdAges": [
+            "CHILD",
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "contactsLocationsModule": {
+          "overallOfficials": [
+            {
+              "name": "Nalinee Saiprasertkit, MD.",
+              "affiliation": "Chulalongkorn University",
+              "role": "PRINCIPAL_INVESTIGATOR"
+            }
+          ],
+          "locations": [
+            {
+              "facility": "Chulalongkorn university",
+              "city": "Bangkok",
+              "zip": "10330",
+              "country": "Thailand",
+              "geoPoint": {
+                "lat": 13.75398,
+                "lon": 100.50144
+              }
+            }
+          ]
+        }
+      },
+      "derivedSection": {
+        "miscInfoModule": {
+          "versionHolder": "2026-12-18"
+        },
+        "conditionBrowseModule": {
+          "meshes": [
+            {
+              "id": "D010538",
+              "term": "Peritonitis"
+            }
+          ],
+          "ancestors": [
+            {
+              "id": "D059413",
+              "term": "Intraabdominal Infections"
+            },
+            {
+              "id": "D007239",
+              "term": "Infections"
+            },
+            {
+              "id": "D010532",
+              "term": "Peritoneal Diseases"
+            },
+            {
+              "id": "D004066",
+              "term": "Digestive System Diseases"
+            }
+          ]
+        }
+      },
+      "hasResults": false
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT02872038",
+          "orgStudyIdInfo": {
+            "id": "MONOCEF"
+          },
+          "organization": {
+            "fullName": "Chulalongkorn University",
+            "class": "OTHER"
+          },
+          "briefTitle": "Comparing Cefepime Versus Cefazolin Plus Ceftazidime for CAPD-associated Peritonitis",
+          "officialTitle": "A Multicenter, Randomized, Controlled Trial Comparing Cefepime Monotherapy Versus Combination of Cefazolin Plus Ceftazidime for Empirical Treatment of CAPD-associated Peritonitis"
+        },
+        "statusModule": {
+          "statusVerifiedDate": "2017-10",
+          "overallStatus": "COMPLETED",
+          "expandedAccessInfo": {
+            "hasExpandedAccess": false
+          },
+          "startDateStruct": {
+            "date": "2015-08"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2016-11-30",
+            "type": "ACTUAL"
+          },
+          "completionDateStruct": {
+            "date": "2016-11-30",
+            "type": "ACTUAL"
+          },
+          "studyFirstSubmitDate": "2016-07-25",
+          "studyFirstSubmitQcDate": "2016-08-15",
+          "studyFirstPostDateStruct": {
+            "date": "2016-08-18",
+            "type": "ESTIMATED"
+          },
+          "lastUpdateSubmitDate": "2017-10-30",
+          "lastUpdatePostDateStruct": {
+            "date": "2017-10-31",
+            "type": "ACTUAL"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "responsibleParty": {
+            "type": "PRINCIPAL_INVESTIGATOR",
+            "investigatorFullName": "Thidarat Kitrungphaiboon, MD",
+            "investigatorTitle": "Fellow of Nephrology",
+            "investigatorAffiliation": "Chulalongkorn University"
+          },
+          "leadSponsor": {
+            "name": "Chulalongkorn University",
+            "class": "OTHER"
+          },
+          "collaborators": [
+            {
+              "name": "The Kidney Foundation of Thailand",
+              "class": "UNKNOWN"
+            },
+            {
+              "name": "Siam Pharmaceutical Co Ltd",
+              "class": "UNKNOWN"
+            }
+          ]
+        },
+        "descriptionModule": {
+          "briefSummary": "The purpose of this study is to compare the efficacy of empirical antibiotics of CAPD-associated peritonitis with intraperitoneal, continuous dosing of cefepime monotherapy versus combination of cefazolin and ceftazidime. Patients were randomized to be administered either intraperitoneal cefepime 1 g loading then 250 mg all exchanges (treatment group) or cefazolin and ceftazidime (control group) in the same dose.",
+          "detailedDescription": "The International Society of Peritoneal Dialysis (ISPD) guideline suggest to use combination of antibiotics to cover both of gram positive and gram negative bacteria. The usual regimen in Thailand is cefazolin plus ceftazidime. Despite combination therapy, monotherapy is also possible for empirical treatment of CAPD-associated peritonitis since it helps to lowering staff burden and lowering risk of contamination. Cefepime could be an ideal antibiotic for empirical treatment of CAPD-associated peritonitis as it is an extended-spectrum cephalosporin, forth generation, covering most of gram positive and gram negative bacteria. In addition, cefepime is not broken down by many of the beta-lactamases and less beta-lactamases inducer. This study aims to prove the noninferiority of cefepime monotherapy to cefazolin plus ceftazidime for empirical treatment of CAPD-associated peritonitis.\n\nCAPD-associated peritonitis was diagnosed by at least two of the following criteria: abdominal pain or cloudy peritoneal dialysis fluid (PDF); PDF white cell count \\> 100/\u03bcL with \\> 50% polymorphonuclear(PMN); and positive gram stain or culture. The patients were randomized into two groups by block of four randomization, sealed envelope. Treatment group was treated with intraperitoneal (IP) cefepime 1 g loading following by maintenance dose 250 mg IP all exchanges. Control group was treated with cefazolin 1 g IP loading and ceftazidime 1 g IP loading following by maintenance dose of cefazolin and ceftazidime 250 mg IP all exchanges. If a patient had residual urine \u2265 100 ml/day, dose of antibiotics would be increased by 25%.\n\nOn the first day, the initial blood tests for complete blood count, electrolyte, BUN, creatinine, calcium, phosphate and magnesium were obtained. While peritoneal dialysis fluid were collected using two methods of bacterial culture, both of centrifugation of 50 ml peritoneal dialysis fluid at 3,000 g for 15 minutes and bedside 5-10 ml of peritoneal dialysis fluid inoculated into the blood culture bottles. PDF gram stain and bacterial culture were done. The patients were followed on day 3, 5, 10, 14, 21 and 28 days after the completion of antibiotic course. If clinical improved, the antibiotics would be adjusted according to the culture result and sensitivity after day 5. If clinical not improved the antibiotics would be step up and Tenckhoff catheter removal was considered (on any day of treatment). The patients were treated at least 14 days or 21 days depend on the culture result (as the recommendation of ISPD guideline 2010)."
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Peritoneal Dialysis Associated Peritonitis"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE4"
+          ],
+          "designInfo": {
+            "allocation": "RANDOMIZED",
+            "interventionModel": "PARALLEL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 154,
+            "type": "ACTUAL"
+          }
+        },
+        "armsInterventionsModule": {
+          "armGroups": [
+            {
+              "label": "Treatment",
+              "type": "EXPERIMENTAL",
+              "description": "Cefepime intraperitoneal continuous dosing",
+              "interventionNames": [
+                "Drug: Cefepime"
+              ]
+            },
+            {
+              "label": "Control",
+              "type": "ACTIVE_COMPARATOR",
+              "description": "Cefazolin plus Ceftazidime intraperitoneal continuous dosing",
+              "interventionNames": [
+                "Drug: Cefazolin plus Ceftazidime"
+              ]
+            }
+          ],
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Cefepime",
+              "description": "Cefepime intraperitoneal continuous dosing",
+              "armGroupLabels": [
+                "Treatment"
+              ]
+            },
+            {
+              "type": "DRUG",
+              "name": "Cefazolin plus Ceftazidime",
+              "armGroupLabels": [
+                "Control"
+              ],
+              "otherNames": [
+                "Control group"
+              ]
+            }
+          ]
+        },
+        "outcomesModule": {
+          "primaryOutcomes": [
+            {
+              "measure": "Primary response rate",
+              "description": "Resolution of clinical peritonitis and peritoneal dialysis fluid WBC \\< 100 /\u03bcL with PMN \\< 50% at day 10",
+              "timeFrame": "day 10 of treatment"
+            }
+          ],
+          "secondaryOutcomes": [
+            {
+              "measure": "Initial response rate",
+              "description": "Resolution of clinical peritonitis and peritoneal dialysis fluid WBC \\< 100 /\u03bcL with PMN \\< 50% at day 5",
+              "timeFrame": "day 5 of treatment"
+            }
+          ],
+          "otherOutcomes": [
+            {
+              "measure": "Complete cure rate",
+              "description": "Complete resolution without relapse or recurrent within 28 days after completion of antibiotics.",
+              "timeFrame": "28 days after completion of antibiotics"
+            },
+            {
+              "measure": "Relapse peritonitis rate",
+              "description": "Recur of peritonitis with the same organism or sterile culture within 28 days after completion antibiotics",
+              "timeFrame": "28 days after completion antibiotics"
+            },
+            {
+              "measure": "Recurrent peritonitis rate",
+              "description": "Recur of peritonitis with different organism within 28 days after completion antibiotics",
+              "timeFrame": "28 days after completion antibiotics"
+            },
+            {
+              "measure": "Death rate",
+              "description": "Death from any cause",
+              "timeFrame": "28 days after completion antibiotics"
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "eligibilityCriteria": "Inclusion Criteria:\n\n* Age more than 18 years\n* CAPD initiation more than 4 weeks\n\nExclusion Criteria:\n\n* Exit site or tunnel infection\n* Sepsis\n* Previous CAPD-associated peritonitis treatment within 4 weeks\n* Drug allergy to cephalosporin\n* Tenckhoff catheter malfunction\n* Hospitalization more than 48 hours\n* Fungal or Mycobacterium infection\n* Suspected secondary peritonitis\n* Concomitant antibiotics.",
+          "healthyVolunteers": false,
+          "sex": "ALL",
+          "minimumAge": "18 Years",
+          "stdAges": [
+            "ADULT",
+            "OLDER_ADULT"
+          ]
+        },
+        "contactsLocationsModule": {
+          "locations": [
+            {
+              "facility": "Chulalongkorn University",
+              "city": "Bangkok",
+              "zip": "10500",
+              "country": "Thailand",
+              "geoPoint": {
+                "lat": 13.75398,
+                "lon": 100.50144
+              }
+            }
+          ]
+        },
+        "referencesModule": {
+          "references": [
+            {
+              "pmid": "31331757",
+              "type": "DERIVED",
+              "citation": "Kitrungphaiboon T, Puapatanakul P, Chuengsaman P, Tiskajornsiri K, Halue G, Siribamrungwong M, Matayart S, Chongthanakorn K, Poonvivatchaikarn U, Boonyakrai C, Somboonsilp W, Katavetin P, Praditpornsilpa K, Eiam-Ong S, Johnson DW, Kanjanabuch T. Intraperitoneal Cefepime Monotherapy Versus Combination Therapy of Cefazolin Plus Ceftazidime for Empirical Treatment of CAPD-Associated Peritonitis: A Multicenter, Open-Label, Noninferiority, Randomized, Controlled Trial. Am J Kidney Dis. 2019 Nov;74(5):601-609. doi: 10.1053/j.ajkd.2019.05.011. Epub 2019 Jul 19."
+            }
+          ]
+        }
+      },
+      "derivedSection": {
+        "miscInfoModule": {
+          "versionHolder": "2026-12-18"
+        },
+        "interventionBrowseModule": {
+          "meshes": [
+            {
+              "id": "D000077723",
+              "term": "Cefepime"
+            },
+            {
+              "id": "D002437",
+              "term": "Cefazolin"
+            },
+            {
+              "id": "D002442",
+              "term": "Ceftazidime"
+            },
+            {
+              "id": "D035061",
+              "term": "Control Groups"
+            }
+          ],
+          "ancestors": [
+            {
+              "id": "D002511",
+              "term": "Cephalosporins"
+            },
+            {
+              "id": "D047090",
+              "term": "beta-Lactams"
+            },
+            {
+              "id": "D007769",
+              "term": "Lactams"
+            },
+            {
+              "id": "D000577",
+              "term": "Amides"
+            },
+            {
+              "id": "D009930",
+              "term": "Organic Chemicals"
+            },
+            {
+              "id": "D013843",
+              "term": "Thiazines"
+            },
+            {
+              "id": "D013457",
+              "term": "Sulfur Compounds"
+            },
+            {
+              "id": "D006574",
+              "term": "Heterocyclic Compounds, 2-Ring"
+            },
+            {
+              "id": "D000072471",
+              "term": "Heterocyclic Compounds, Fused-Ring"
+            },
+            {
+              "id": "D006571",
+              "term": "Heterocyclic Compounds"
+            },
+            {
+              "id": "D002509",
+              "term": "Cephaloridine"
+            },
+            {
+              "id": "D015340",
+              "term": "Epidemiologic Research Design"
+            },
+            {
+              "id": "D004812",
+              "term": "Epidemiologic Methods"
+            },
+            {
+              "id": "D008919",
+              "term": "Investigative Techniques"
+            },
+            {
+              "id": "D012107",
+              "term": "Research Design"
+            },
+            {
+              "id": "D008722",
+              "term": "Methods"
+            }
+          ]
+        }
+      },
+      "hasResults": false
+    }
+  ]
+}
