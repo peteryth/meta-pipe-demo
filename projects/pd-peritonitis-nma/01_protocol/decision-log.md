@@ -33,6 +33,10 @@
 ### D009: Search run before PROSPERO registration (2026-12-19, user decision)
 - Deviation from strict mode. Register as soon as possible, state the search date honestly in PROSPERO field 5 (searches started), and disclose in Methods.
 
+### D010: Title/abstract screening by two AI reviewers (2026-12-19)
+- Reviewer 1 Claude Haiku, Reviewer 2 Claude Sonnet, isolated CLI calls; third-reviewer adjudication in session. kappa 0.595 (< 0.60 gate); advance-vs-exclude kappa 0.625. Resolution of the gate failure pending user decision.
+- Dose/schedule/duration trials advanced as `maybe` so D007's separate sub-analysis can use them.
+
 ## Assumptions
 1. Outcome definitions in older trials can be mapped to ISPD 2022 terms; unmappable ones flagged.
 2. Episode-randomised data are analysed per episode.
